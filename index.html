@@ -7,15 +7,101 @@
   Para mudar WhatsApp, frases animadas ou cor das partículas:
   procure "CONFIGURAÇÕES" (Ctrl+F) perto do fim deste arquivo.
   Cores e fontes: procure "VARIÁVEIS" no bloco <style>.
+  Perguntas frequentes: se mudar um texto na seção DÚVIDAS,
+  mude também no bloco "DADOS ESTRUTURADOS" logo abaixo.
   ============================================================
 -->
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guilherme Joji · Lean + IA com resultado medido</title>
+  <title>Consultoria Lean e IA para aumentar o OEE | Guilherme Joji</title>
   <meta name="description"
-    content="Engenheiro de Produção e Lean Six Sigma Black Belt. Melhoria operacional e IA aplicada à indústria, com resultado medido em OEE e EBITDA." />
+    content="Máquina parada, custo alto ou processo lento? Consultoria Lean Six Sigma e IA na indústria para aumentar o OEE, reduzir perdas e melhorar o EBITDA." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Aumente o OEE e o EBITDA da sua indústria com Lean e IA" />
+  <meta property="og:description"
+    content="Consultoria Lean Six Sigma e IA para reduzir perdas, custos e tempo de processo na indústria." />
+
+  <!-- DADOS ESTRUTURADOS (lidos por buscadores e IAs) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#guilherme-joji",
+        "name": "Guilherme Joji",
+        "jobTitle": "Consultor Lean Six Sigma e IA para indústria",
+        "description": "Engenheiro de Produção e Lean Six Sigma Black Belt. Atua com aumento de OEE, redução de perdas e IA aplicada à indústria.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Produttare",
+          "url": "https://produttare.com.br"
+        },
+        "knowsAbout": ["OEE", "Lean Manufacturing", "Six Sigma", "Kaizen", "5S", "Inteligência Artificial na indústria", "RPA", "Redução de custos industriais"],
+        "sameAs": [
+          "https://www.linkedin.com/in/guilherme-joji/",
+          "https://github.com/GuilhermeJoji"
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Consultoria Lean e IA para indústria",
+        "serviceType": "Consultoria em melhoria operacional",
+        "description": "Diagnóstico de perdas, melhoria de processos com Lean Six Sigma e implantação de IA e RPA com retorno mensurável.",
+        "provider": { "@id": "#guilherme-joji" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como aumentar o OEE da minha indústria?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O OEE é o resultado de disponibilidade × performance × qualidade. Para aumentar, primeiro meça os três fatores e descubra qual derruba mais o indicador. Depois, ataque a causa raiz dessa perda: paradas não planejadas, setup demorado, baixa velocidade ou refugo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como reduzir custos de produção sem comprar máquina nova?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Comece pela capacidade que você já paga e não usa. Reduzir paradas, retrabalho, refugo e espera permite produzir mais com a mesma estrutura, o que baixa o custo por unidade quando há demanda para o volume adicional."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde a Inteligência Artificial dá retorno na indústria?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Onde existe uma perda medida, um processo estável e dados confiáveis. Exemplos comuns são previsão de falhas, inspeção de qualidade e automação de tarefas administrativas repetitivas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso melhorar o processo antes de automatizar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Automatizar um processo com desperdício só deixa o desperdício mais rápido. Primeiro se elimina o que não agrega valor; depois se automatiza o que sobrou."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Em quanto tempo o resultado aparece?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende do processo e do ponto de partida. Em um projeto em empresa de logística, o tempo de execução dos processos caiu 87% em um mês. Por isso todo projeto começa pela medição: ela mostra o ganho possível e o prazo realista."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,8 +124,8 @@
       --azul-hover: #185DB5;
       --azul-claro: #5B9BF0;    /* links, ícones e destaques sobre o fundo escuro */
 
-      --degrade-inicio: #1e90ff; /* degradê: só logo, OEE/EBITDA e números de resultado */
-      --degrade-fim: #4FB8A8;
+      --degrade-inicio: #6FE0CB; /* degradê: verde claro → azul mais escuro */
+      --degrade-fim: #2A7DE1;
 
       --ambar: #F0A04B;         /* destaque único: botão Contato do menu */
 
@@ -123,6 +209,16 @@
       margin: 14px 0 28px;
     }
 
+    .intro-secao {
+      max-width: 680px;
+      color: var(--texto-2);
+      margin-bottom: 28px;
+    }
+
+    .cta-secao {
+      margin-top: 32px;
+    }
+
     /* =================== BOTÕES =================== */
     .btn-primario,
     .btn-secundario {
@@ -186,7 +282,7 @@
       position: fixed;
       width: 100%;
       top: 0;
-      z-index: 999;
+      z-index: 997;
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
@@ -244,6 +340,7 @@
 
     #nav-menu.active {
       transform: translateX(0);
+      visibility: visible;
     }
 
     .close-btn {
@@ -277,6 +374,10 @@
       margin: 0 auto;
     }
 
+    .topo-site {
+      max-width: 680px;
+    }
+
     .topo-site h1 {
       font-size: 46px;
       margin-bottom: 18px;
@@ -285,7 +386,7 @@
     .slogan {
       font-size: 18px;
       color: var(--texto-2);
-      max-width: 560px;
+      max-width: 580px;
     }
 
     .typing-linha {
@@ -391,12 +492,17 @@
       color: var(--texto-2);
     }
 
+    .texto-sobre .rotulo {
+      color: var(--azul-claro);
+      margin-bottom: 10px;
+    }
+
     .texto-sobre strong {
       color: var(--texto);
       font-weight: 500;
     }
 
-    .texto-sobre .btn-primario {
+    .texto-sobre .btn-secundario {
       margin-top: 8px;
     }
 
@@ -409,17 +515,21 @@
     }
 
     /* =================== SEÇÕES COM LARGURA MÁXIMA =================== */
+    .sessao-problemas,
     .sessao-metodo,
     .sessao-casos,
     .sessao-competencias,
+    .sessao-duvidas,
     #contato {
       max-width: 1200px;
       margin: 0 auto;
     }
 
+    .sessao-problemas h2,
     .sessao-metodo h2,
     .sessao-casos h2,
     .sessao-competencias h2,
+    .sessao-duvidas h2,
     #contato h2 {
       font-size: 32px;
     }
@@ -445,6 +555,29 @@
 
     .card p {
       color: var(--texto-2);
+    }
+
+    .cards-problemas {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 20px;
+    }
+
+    .card-problema > i {
+      font-size: 22px;
+      color: var(--azul-claro);
+    }
+
+    .card-problema .solucao {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--linha);
+      color: var(--texto);
+    }
+
+    .card-problema .solucao strong {
+      color: var(--azul-claro);
+      font-weight: 500;
     }
 
     .cards-metodo {
@@ -480,6 +613,7 @@
     }
 
     .card-caso .numero-caso {
+      width: fit-content;
       font-size: 56px;
       line-height: 1.1;
       margin: 10px 0 6px;
@@ -496,6 +630,10 @@
 
     .caso-texto h3 {
       margin-top: 0;
+    }
+
+    .caso-texto p + p {
+      margin-top: 12px;
     }
 
     /* =================== COMPETÊNCIAS =================== */
@@ -518,6 +656,35 @@
 
     .chips li i {
       color: var(--azul-claro);
+    }
+
+    /* =================== DÚVIDAS =================== */
+    .lista-duvidas {
+      max-width: 820px;
+    }
+
+    .lista-duvidas details {
+      border-bottom: 1px solid var(--linha);
+      padding: 18px 0;
+    }
+
+    .lista-duvidas summary {
+      cursor: pointer;
+    }
+
+    .lista-duvidas summary h3 {
+      display: inline;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .lista-duvidas summary:hover {
+      color: var(--azul-claro);
+    }
+
+    .lista-duvidas details p {
+      margin-top: 12px;
+      color: var(--texto-2);
     }
 
     /* =================== CONTATO =================== */
@@ -560,6 +727,11 @@
       margin-top: 8px;
     }
 
+    .ajuda-form {
+      font-size: 14px;
+      color: var(--texto-2);
+    }
+
     /* =================== FOOTER =================== */
     footer {
       text-align: center;
@@ -570,12 +742,8 @@
       font-size: 14px;
     }
 
-    /* =================== CELULAR =================== */
-    @media (max-width: 768px) {
-      .secao { padding: 64px 20px; }
-
-      header.header-entrada { padding: 14px 20px; }
-
+    /* =================== TELAS MÉDIAS E CELULAR: MENU =================== */
+    @media (max-width: 900px) {
       .menu-toggle { display: block; }
 
       .links-desktop { display: none; }
@@ -586,12 +754,13 @@
         top: 0;
         right: 0;
         transform: translateX(100%);
+        visibility: hidden;
         width: 260px;
         height: 100%;
         background-color: var(--fundo-2);
         flex-direction: column;
         padding: 20px;
-        transition: transform 0.3s;
+        transition: transform 0.3s, visibility 0.3s;
         z-index: 999;
         border-left: 1px solid var(--linha);
       }
@@ -618,6 +787,13 @@
       .nav ul li a:not(.btn-contato-nav) {
         color: var(--texto);
       }
+    }
+
+    /* =================== CELULAR =================== */
+    @media (max-width: 768px) {
+      .secao { padding: 64px 20px; }
+
+      header.header-entrada { padding: 14px 20px; }
 
       .home-container {
         flex-direction: column-reverse;
@@ -636,6 +812,11 @@
       }
 
       .topo-site h1 { font-size: 34px; }
+
+      .typing-linha {
+        font-size: 16px;
+        min-height: 52px;
+      }
 
       .image-conteiner img {
         width: 200px;
@@ -674,27 +855,31 @@
     <a href="#home" class="logo" aria-label="Início"><span class="texto-degrade">GJ.</span></a>
 
     <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
-    <div class="menu-overlay" id="menu-overlay" onclick="toggleMenu()"></div>
-
-    <nav class="nav" id="nav-menu" aria-label="Menu">
-      <button class="close-btn" onclick="toggleMenu()" aria-label="Fechar menu">✖</button>
-      <ul>
-        <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
-        <li><a href="#metodo" onclick="toggleMenu()">Método</a></li>
-        <li><a href="#casos" onclick="toggleMenu()">Casos</a></li>
-        <li><a href="#competencias" onclick="toggleMenu()">Competências</a></li>
-        <li><a class="btn-contato-nav" href="#contato" onclick="toggleMenu()">Contato</a></li>
-      </ul>
-    </nav>
 
     <ul class="links-desktop">
+      <li><a href="#problemas">Problemas</a></li>
+      <li><a href="#metodo">Solução</a></li>
+      <li><a href="#casos">Resultados</a></li>
       <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#metodo">Método</a></li>
-      <li><a href="#casos">Casos</a></li>
-      <li><a href="#competencias">Competências</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
       <li><a class="btn-contato-nav" href="#contato">Contato</a></li>
     </ul>
   </header>
+
+  <!-- MENU DO CELULAR (fica fora do header para ocupar a tela toda) -->
+  <div class="menu-overlay" id="menu-overlay" onclick="toggleMenu()"></div>
+
+  <nav class="nav" id="nav-menu" aria-label="Menu">
+    <button class="close-btn" onclick="toggleMenu()" aria-label="Fechar menu">✖</button>
+    <ul>
+      <li><a href="#problemas" onclick="toggleMenu()">Problemas</a></li>
+      <li><a href="#metodo" onclick="toggleMenu()">Solução</a></li>
+      <li><a href="#casos" onclick="toggleMenu()">Resultados</a></li>
+      <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
+      <li><a href="#duvidas" onclick="toggleMenu()">Dúvidas</a></li>
+      <li><a class="btn-contato-nav" href="#contato" onclick="toggleMenu()">Contato</a></li>
+    </ul>
+  </nav>
 
   <main>
     <!-- HOME -->
@@ -703,18 +888,18 @@
 
       <div class="home-container">
         <div class="topo-site slide-in-left">
-          <p class="rotulo">// lean + IA · resultado medido</p>
-          <h1>Lean e IA que aparecem<br />no <span class="texto-degrade">OEE</span> e no <span
-              class="texto-degrade">EBITDA</span>.</h1>
+          <p class="rotulo">// consultoria Lean + IA para indústria</p>
+          <h1>Aumente o <span class="texto-degrade">OEE</span> e o <span class="texto-degrade">EBITDA</span> da sua
+            indústria com Lean e IA</h1>
           <p class="slogan">
-            Sou Guilherme Joji, Engenheiro de Produção e Lean Six Sigma Black Belt.
-            Ajudo indústrias a eliminar perdas e a implantar IA onde ela realmente dá retorno.
+            Máquina parada, retrabalho e processo lento consomem sua margem todos os dias. Eu encontro onde a sua
+            operação perde dinheiro, elimino a causa e aplico IA onde ela dá retorno.
           </p>
-          <p class="typing-linha">Sou <span class="destaque" id="typing"></span></p>
+          <p class="typing-linha">Sua indústria precisa <span class="destaque" id="typing"></span></p>
 
           <div class="acoes">
-            <a href="#casos" class="btn-primario">Ver resultados</a>
-            <a href="#contato" class="btn-secundario">Conversar</a>
+            <a href="#contato" class="btn-primario">Falar sobre minha operação</a>
+            <a href="#casos" class="btn-secundario">Ver resultado</a>
           </div>
 
           <div class="social-icons">
@@ -728,77 +913,91 @@
         </div>
 
         <div class="image-conteiner slide-in-right">
-          <img src="img/minhafotoprofissional2.PNG" alt="Foto de Guilherme Joji" />
+          <img src="img/minhafotoprofissional2.PNG"
+            alt="Guilherme Joji, consultor Lean Six Sigma e IA para indústria" />
         </div>
       </div>
 
-      <a class="arrow-down" href="#sobre" aria-label="Ir para Sobre">
+      <a class="arrow-down" href="#problemas" aria-label="Ir para Problemas">
         <span></span><span></span><span></span>
       </a>
     </section>
 
-    <!-- SOBRE -->
+    <!-- PROBLEMAS -->
     <div class="fundo-alt">
-      <section id="sobre" class="secao">
-        <div class="conteudo">
-          <div class="texto-sobre">
-            <p class="rotulo">// sobre</p>
-            <h2>Do chão de fábrica à decisão gerencial</h2>
-            <hr class="linha-elegante" />
+      <section id="problemas" class="secao sessao-problemas">
+        <p class="rotulo">// problemas</p>
+        <h2>Onde a sua indústria está perdendo dinheiro?</h2>
+        <hr class="linha-elegante" />
 
-            <p>
-              Sou <strong>Engenheiro de Produção</strong> e <strong>Lean Six Sigma Black Belt</strong>, com formação
-              técnica em Mecatrônica. Sou mestrando em Engenharia de Produção na Unisinos, com formação complementar
-              em negócios pela Universidade de Harvard e em análise de dados pela USP.
-            </p>
-
-            <p>
-              Meu trabalho vai da eliminação de perdas e do aumento de produtividade no chão de fábrica ao redesenho
-              de processos administrativos com impacto na estrutura de custos, em indústrias, logística e serviços.
-              Também conduzo projetos de implantação de Inteligência Artificial em ambiente industrial, com foco em
-              resultado mensurável em OEE e EBITDA.
-            </p>
-
-            <p>
-              Integro Excelência Operacional (Lean, Six Sigma, Kaizen, 5S) com Transformação Digital (RPA, IA e
-              dados). Hoje atuo como Consultor Associado na
-              <a href="https://produttare.com.br" target="_blank" rel="noopener">Produttare</a>.
-            </p>
-
-            <a href="https://docs.google.com/document/d/1ryuu5a_9Y8PmaE-pu2jRdORm8a1GwxXf/view" target="_blank"
-              class="btn-primario" rel="noopener">
-              <i class="fa-solid fa-download" aria-hidden="true"></i> Baixar currículo
-            </a>
+        <div class="cards-problemas">
+          <div class="card card-problema">
+            <i class="fa-solid fa-gauge-high" aria-hidden="true"></i>
+            <h3>OEE baixo e máquina parada</h3>
+            <p>Paradas não planejadas, setup demorado e refugo reduzem a produção, e ninguém sabe ao certo qual perda
+              pesa mais.</p>
+            <p class="solucao"><strong>Solução:</strong> medir o OEE, priorizar a maior perda e eliminar a causa
+              raiz.</p>
           </div>
 
-          <img class="imagem-sobre" src="img/iamac.PNG" alt="Guilherme Joji trabalhando" />
+          <div class="card card-problema">
+            <i class="fa-solid fa-coins" aria-hidden="true"></i>
+            <h3>Custo de produção alto</h3>
+            <p>A fábrica trabalha mais, mas a margem não acompanha. Retrabalho, espera e desperdício ficam escondidos
+              no custo por unidade.</p>
+            <p class="solucao"><strong>Solução:</strong> reduzir desperdícios com Lean Six Sigma e acompanhar o efeito
+              no custo.</p>
+          </div>
+
+          <div class="card card-problema">
+            <i class="fa-solid fa-hourglass-half" aria-hidden="true"></i>
+            <h3>Processos lentos e manuais</h3>
+            <p>Planilhas, digitação repetida e aprovações demoradas ocupam a equipe e atrasam decisões.</p>
+            <p class="solucao"><strong>Solução:</strong> redesenhar o fluxo e automatizar com RPA e IA o que ainda for
+              necessário.</p>
+          </div>
+
+          <div class="card card-problema">
+            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+            <h3>IA que não sai do piloto</h3>
+            <p>A empresa quer usar Inteligência Artificial, mas não sabe por onde começar nem como provar o
+              retorno.</p>
+            <p class="solucao"><strong>Solução:</strong> escolher a aplicação pela perda que ela resolve e medir o
+              antes e o depois.</p>
+          </div>
+        </div>
+
+        <div class="cta-secao">
+          <a href="#contato" class="btn-primario">Quero resolver um desses problemas</a>
         </div>
       </section>
     </div>
 
-    <!-- MÉTODO -->
+    <!-- SOLUÇÃO / MÉTODO -->
     <section id="metodo" class="secao sessao-metodo">
-      <p class="rotulo">// método</p>
-      <h2>Primeiro a perda sai. Depois a IA entra.</h2>
+      <p class="rotulo">// solução</p>
+      <h2>Como aumentar o OEE e reduzir custos em 3 etapas</h2>
       <hr class="linha-elegante" />
+      <p class="intro-secao">Primeiro a perda sai. Depois a IA entra. Assim você investe em tecnologia sabendo qual
+        resultado esperar.</p>
 
       <div class="cards-metodo">
         <div class="card">
           <span class="numero-etapa">01</span>
-          <h3>Medir</h3>
-          <p>Linha de base antes de qualquer mudança: OEE, lead time, custo por unidade. Sem número, não há resultado
-            a provar.</p>
+          <h3>Medir as perdas</h3>
+          <p>Levanto OEE, lead time e custo por unidade antes de qualquer mudança. Você passa a ver onde está a maior
+            oportunidade de ganho.</p>
         </div>
         <div class="card">
           <span class="numero-etapa">02</span>
-          <h3>Eliminar perdas</h3>
-          <p>Lean e Six Sigma para atacar a causa raiz. Automatizar um processo com desperdício só deixa o
+          <h3>Eliminar desperdícios</h3>
+          <p>Uso Lean e Six Sigma para atacar a causa raiz. Automatizar um processo com desperdício só deixa o
             desperdício mais rápido.</p>
         </div>
         <div class="card">
           <span class="numero-etapa">03</span>
-          <h3>Aplicar IA</h3>
-          <p>IA e RPA só onde o retorno é mensurável, adaptadas à realidade da operação e acompanhadas até o
+          <h3>Aplicar IA e automação</h3>
+          <p>Implanto IA e RPA só onde o retorno é mensurável, adaptadas à sua operação e acompanhadas até o
             resultado.</p>
         </div>
       </div>
@@ -807,74 +1006,169 @@
     <!-- CASOS -->
     <div class="fundo-alt">
       <section id="casos" class="secao sessao-casos">
-        <p class="rotulo">// casos</p>
-        <h2>Resultado medido</h2>
+        <p class="rotulo">// resultados</p>
+        <h2>Economia de tempo comprovada em processos logísticos</h2>
         <hr class="linha-elegante" />
 
         <div class="card card-caso">
           <div class="caso-numero">
             <p class="setor">Logística</p>
-            <p class="numero-caso resultado texto-degrade">−87%</p>
-            <p class="metrica">no tempo de execução de processos</p>
+            <p class="numero-caso resultado texto-degrade">87%</p>
+            <p class="metrica">de economia de tempo nos processos</p>
             <p class="prazo">em 1 mês</p>
           </div>
           <div class="caso-texto">
-            <h3>Projeto em empresa de logística</h3>
+            <h3>Empresa de logística economiza 87% do tempo de processo</h3>
+            <!-- COMPLETAR: se puder, diga aqui qual era o processo e quantas horas ele levava antes. -->
             <p>
-              Projeto que liderei integrando Excelência Operacional e Transformação Digital. Em um mês, o tempo de
-              execução dos processos caiu 87%.
+              <strong>Desafio:</strong> reduzir o tempo gasto na execução dos processos.
+            </p>
+            <p>
+              <strong>Solução:</strong> liderei um projeto que integrou Excelência Operacional e Transformação
+              Digital.
+            </p>
+            <p>
+              <strong>Resultado:</strong> em um mês, os processos passaram a consumir 87% menos tempo.
             </p>
           </div>
+        </div>
+
+        <div class="cta-secao">
+          <a href="#contato" class="btn-primario">Quero economizar tempo na minha operação</a>
         </div>
       </section>
     </div>
 
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="conteudo">
+        <div class="texto-sobre">
+          <p class="rotulo">// sobre</p>
+          <h2>Consultor Lean Six Sigma, do chão de fábrica à decisão gerencial</h2>
+          <hr class="linha-elegante" />
+
+          <p>
+            Sou <strong>Guilherme Joji</strong>, <strong>Engenheiro de Produção</strong> e <strong>Lean Six Sigma
+              Black Belt</strong>. Ajudo indústrias, empresas de logística e de serviços a produzir mais, reduzir
+            custos e usar Inteligência Artificial com retorno mensurável.
+          </p>
+
+          <p>
+            Trabalho nas duas pontas: elimino perdas no chão de fábrica e redesenho processos administrativos que
+            pesam na estrutura de custos. Para isso, integro Excelência Operacional (Lean, Six Sigma, Kaizen, 5S) e
+            Transformação Digital (RPA, IA e dados).
+          </p>
+
+          <p>
+            Tenho formação técnica em Mecatrônica, sou mestrando em Engenharia de Produção na Unisinos e tenho
+            formação complementar em negócios pela Universidade de Harvard e em análise de dados pela USP. Hoje atuo
+            como Consultor Associado na
+            <a href="https://produttare.com.br" target="_blank" rel="noopener">Produttare</a>.
+          </p>
+
+          <a href="https://docs.google.com/document/d/1ryuu5a_9Y8PmaE-pu2jRdORm8a1GwxXf/view" target="_blank"
+            class="btn-secundario" rel="noopener">
+            <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Ver currículo
+          </a>
+        </div>
+
+        <img class="imagem-sobre" src="img/iamac.PNG" alt="Guilherme Joji trabalhando em projeto de melhoria com IA" />
+      </div>
+    </section>
+
     <!-- COMPETÊNCIAS -->
-    <section id="competencias" class="secao sessao-competencias">
-      <p class="rotulo">// competências</p>
-      <h2>Ferramentas que uso</h2>
+    <div class="fundo-alt">
+      <section id="competencias" class="secao sessao-competencias">
+        <p class="rotulo">// ferramentas</p>
+        <h2>Ferramentas para reduzir perdas e aumentar a produtividade</h2>
+        <hr class="linha-elegante" />
+
+        <ul class="chips">
+          <li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> OEE</li>
+          <li><i class="fa-solid fa-gears" aria-hidden="true"></i> Lean Manufacturing</li>
+          <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Six Sigma</li>
+          <li><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Kaizen</li>
+          <li><i class="fa-solid fa-table-cells" aria-hidden="true"></i> 5S</li>
+          <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligência Artificial</li>
+          <li><i class="fa-solid fa-robot" aria-hidden="true"></i> RPA</li>
+          <li><i class="fa-solid fa-database" aria-hidden="true"></i> Análise de dados</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- DÚVIDAS -->
+    <section id="duvidas" class="secao sessao-duvidas">
+      <p class="rotulo">// dúvidas</p>
+      <h2>Perguntas frequentes sobre OEE, Lean e IA na indústria</h2>
       <hr class="linha-elegante" />
 
-      <ul class="chips">
-        <li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> OEE</li>
-        <li><i class="fa-solid fa-gears" aria-hidden="true"></i> Lean</li>
-        <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Six Sigma</li>
-        <li><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Kaizen</li>
-        <li><i class="fa-solid fa-table-cells" aria-hidden="true"></i> 5S</li>
-        <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligência Artificial</li>
-        <li><i class="fa-solid fa-robot" aria-hidden="true"></i> RPA</li>
-        <li><i class="fa-solid fa-database" aria-hidden="true"></i> Análise de dados</li>
-      </ul>
+      <div class="lista-duvidas">
+        <details open>
+          <summary><h3>Como aumentar o OEE da minha indústria?</h3></summary>
+          <p>O OEE é o resultado de disponibilidade × performance × qualidade. Para aumentar, primeiro meça os três
+            fatores e descubra qual derruba mais o indicador. Depois, ataque a causa raiz dessa perda: paradas não
+            planejadas, setup demorado, baixa velocidade ou refugo.</p>
+        </details>
+
+        <details>
+          <summary><h3>Como reduzir custos de produção sem comprar máquina nova?</h3></summary>
+          <p>Comece pela capacidade que você já paga e não usa. Reduzir paradas, retrabalho, refugo e espera permite
+            produzir mais com a mesma estrutura, o que baixa o custo por unidade quando há demanda para o volume
+            adicional.</p>
+        </details>
+
+        <details>
+          <summary><h3>Onde a Inteligência Artificial dá retorno na indústria?</h3></summary>
+          <p>Onde existe uma perda medida, um processo estável e dados confiáveis. Exemplos comuns são previsão de
+            falhas, inspeção de qualidade e automação de tarefas administrativas repetitivas.</p>
+        </details>
+
+        <details>
+          <summary><h3>Preciso melhorar o processo antes de automatizar?</h3></summary>
+          <p>Sim. Automatizar um processo com desperdício só deixa o desperdício mais rápido. Primeiro se elimina o
+            que não agrega valor; depois se automatiza o que sobrou.</p>
+        </details>
+
+        <details>
+          <summary><h3>Em quanto tempo o resultado aparece?</h3></summary>
+          <p>Depende do processo e do ponto de partida. Em um projeto em empresa de logística, o tempo de execução dos
+            processos caiu 87% em um mês. Por isso todo projeto começa pela medição: ela mostra o ganho possível e o
+            prazo realista.</p>
+        </details>
+      </div>
     </section>
 
     <!-- CONTATO -->
     <div class="fundo-alt">
       <section id="contato" class="secao">
         <p class="rotulo">// contato</p>
-        <h2>Vamos conversar sobre a sua operação</h2>
+        <h2>Qual problema está custando mais caro na sua operação?</h2>
         <hr class="linha-elegante" />
+        <p class="intro-secao">Conte o que está acontecendo. A conversa começa pelo seu problema, não por uma
+          ferramenta.</p>
 
         <form id="formContato">
           <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
+          <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome" />
 
           <label for="email">E-mail</label>
-          <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="seu@email.com" />
 
-          <label for="mensagem">Mensagem</label>
+          <label for="mensagem">O que você precisa resolver?</label>
           <textarea id="mensagem" name="mensagem" required
-            placeholder="Conte brevemente o desafio da sua operação"></textarea>
+            placeholder="Ex.: minha linha para muito e não consigo aumentar o OEE"></textarea>
 
           <button type="submit" class="btn-primario">
             <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar pelo WhatsApp
           </button>
+          <p class="ajuda-form">O WhatsApp abre com a mensagem pronta. É só confirmar o envio.</p>
         </form>
       </section>
     </div>
   </main>
 
   <footer>
-    <p>© 2026 Guilherme Joji · Lean + IA com resultado medido</p>
+    <p>© 2026 Guilherme Joji · Consultoria Lean e IA para indústria</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
@@ -889,13 +1183,13 @@
       // Formato: 55 + DDD + número, só dígitos.
       whatsapp: "5511972775432",
 
-      // Frases que aparecem sendo "digitadas" no topo do site.
+      // Frases "digitadas" no topo. Completam: "Sua indústria precisa ..."
       frasesDigitando: [
-        "Engenheiro de Produção",
-        "Lean Six Sigma Black Belt",
-        "Consultor em Melhoria Contínua",
-        "Excelência Operacional",
-        "Transformação Digital & IA"
+        "aumentar o OEE",
+        "reduzir paradas de máquina",
+        "reduzir custos de produção",
+        "automatizar processos manuais",
+        "aplicar IA com retorno"
       ],
 
       // Cor das partículas animadas do fundo do topo.
@@ -924,10 +1218,11 @@
             strings: CONFIG.frasesDigitando,
             typeSpeed: 70,
             backSpeed: 40,
+            backDelay: 1500,
             loop: true
           });
         } else {
-          alvoTyping.textContent = CONFIG.frasesDigitando[1];
+          alvoTyping.textContent = CONFIG.frasesDigitando[0];
         }
       }
 
@@ -968,7 +1263,7 @@
           const mensagem = document.getElementById("mensagem").value.trim();
 
           const texto = encodeURIComponent(
-            `Olá, Guilherme! Meu nome é ${nome}.\nE-mail: ${email}\nMensagem: ${mensagem}`
+            `Olá, Guilherme! Meu nome é ${nome}.\nE-mail: ${email}\nPreciso resolver: ${mensagem}`
           );
 
           window.open(`https://wa.me/${CONFIG.whatsapp}?text=${texto}`, "_blank", "noopener");
