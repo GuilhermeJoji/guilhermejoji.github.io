@@ -1,3 +1,22 @@
+/* ==========================================================
+   CONFIGURAÇÕES — altere aqui
+   ========================================================== */
+const CONFIG = {
+  // WhatsApp que recebe as mensagens do formulário.
+  // Formato: 55 + DDD + número, só dígitos.
+  whatsapp: "5511972775432",
+
+  // Frases que aparecem sendo "digitadas" no topo do site.
+  frasesDigitando: [
+    "Engenheiro de Produção",
+    "Lean Six Sigma Black Belt",
+    "especialista em IA aplicada à indústria",
+    "focado em OEE e EBITDA"
+  ]
+};
+
+/* ========================================================== */
+
 document.addEventListener("DOMContentLoaded", () => {
   // MENU MOBILE
   const menu = document.getElementById("nav-menu");
@@ -9,59 +28,39 @@ document.addEventListener("DOMContentLoaded", () => {
     overlay.classList.toggle("active");
   };
 
-  // TYPED.JS
-  if (window.Typed) {
-    new Typed("#typing", {
-      strings: [
-        "Engenheiro de Produção",
-        "Lean Six Sigma Black Belt",
-        "Consultor em Melhoria Contínua",
-        "Excelência Operacional",
-        "Transformação Digital & IA"
-      ],
-      typeSpeed: 70,
-      backSpeed: 40,
-      loop: true
-    });
+  // TEXTO DIGITANDO (fica fixo para quem pede menos movimento no sistema)
+  const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const alvoTyping = document.getElementById("typing");
+
+  if (alvoTyping) {
+    if (window.Typed && !menosMovimento) {
+      new Typed("#typing", {
+        strings: CONFIG.frasesDigitando,
+        typeSpeed: 60,
+        backSpeed: 35,
+        backDelay: 1600,
+        loop: true
+      });
+    } else {
+      alvoTyping.textContent = CONFIG.frasesDigitando[1];
+    }
   }
 
-  // PARTICLES.JS
-  if (window.particlesJS) {
-    particlesJS("particles-js", {
-      particles: {
-        number: { value: 60, density: { enable: true, value_area: 800 } },
-        color: { value: "#1e90ff" },
-        shape: { type: "circle" },
-        opacity: { value: 0.55 },
-        size: { value: 3, random: true },
-        line_linked: { enable: true, distance: 150, opacity: 0.35, width: 1 },
-        move: { enable: true, speed: 2 }
-      },
-      interactivity: {
-        events: {
-          onhover: { enable: true, mode: "repulse" },
-          onclick: { enable: true, mode: "push" }
-        },
-        modes: {
-          repulse: { distance: 120 },
-          push: { particles_nb: 4 }
-        }
-      },
-      retina_detect: true
+  // FORMULÁRIO → WHATSAPP
+  const form = document.getElementById("formContato");
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault(); // só roda depois que o navegador validou os campos obrigatórios
+
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+
+      const texto = encodeURIComponent(
+        `Olá, Guilherme! Meu nome é ${nome}.\nE-mail: ${email}\nMensagem: ${mensagem}`
+      );
+
+      window.open(`https://wa.me/${CONFIG.whatsapp}?text=${texto}`, "_blank", "noopener");
     });
   }
 });
-
-// WhatsApp (evita recarregar a página ao enviar)
-function enviarWhatsApp(event) {
-  if (event) event.preventDefault();
-
-  const nome = document.getElementById("nome")?.value?.trim() || "";
-  const email = document.getElementById("email")?.value?.trim() || "";
-  const mensagem = document.getElementById("mensagem")?.value?.trim() || "";
-
-  const texto = `Olá! Meu nome é ${nome}%0AEmail: ${email}%0AMensagem: ${mensagem}`;
-  const numero = "5511999999999"; // TROQUE pelo seu número (DDI+DDD+numero)
-
-  window.open(`https://wa.me/${numero}?text=${texto}`, "_blank");
-}
