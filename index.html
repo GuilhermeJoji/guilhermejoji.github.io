@@ -4,70 +4,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guilherme Joji · Lean + IA com resultado medido</title>
+  <meta name="description"
+    content="Engenheiro de Produção e Lean Six Sigma Black Belt. Melhoria operacional e IA aplicada à indústria, com resultado medido em OEE e EBITDA." />
 
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
-  <title>Guilherme Joji</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
   <header class="header-entrada">
-    <h2 class="logo"><span class="texto-degrade">GJ.</span></h2>
+    <a href="#home" class="logo" aria-label="Início"><span class="logo-gj">GJ</span></a>
 
     <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
-
     <div class="menu-overlay" id="menu-overlay" onclick="toggleMenu()"></div>
 
     <nav class="nav" id="nav-menu" aria-label="Menu">
       <button class="close-btn" onclick="toggleMenu()" aria-label="Fechar menu">✖</button>
       <ul>
-        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
         <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
-        <li><a href="#habilidades" onclick="toggleMenu()">Habilidades</a></li>
-        <li><a href="#projetos" onclick="toggleMenu()">Projetos</a></li>
-        <li><a href="#skills" onclick="toggleMenu()">Soft Skills</a></li>
-        <li><a class="contato-btn" href="#contato" onclick="toggleMenu()">Contato</a></li>
+        <li><a href="#metodo" onclick="toggleMenu()">Método</a></li>
+        <li><a href="#casos" onclick="toggleMenu()">Casos</a></li>
+        <li><a href="#competencias" onclick="toggleMenu()">Competências</a></li>
+        <li><a class="btn-destaque" href="#contato" onclick="toggleMenu()">Contato</a></li>
       </ul>
     </nav>
 
-    <ul class="links-descktop">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#sobre">Sobre mim</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#skills">Soft Skills</a></li>
-      <li class="border"><a href="#contato">Contato</a></li>
+    <ul class="links-desktop">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#casos">Casos</a></li>
+      <li><a href="#competencias">Competências</a></li>
+      <li><a class="btn-destaque" href="#contato">Contato</a></li>
     </ul>
   </header>
 
   <main>
+    <!-- HOME -->
     <section id="home" class="secao-home">
-      <div id="particles-js"></div>
-
       <div class="home-container">
         <div class="topo-site slide-in-left">
-          <h1>Olá, meu nome é <span class="texto-degrade guilherme">Guilherme</span></h1>
-          <h2>Sou <span class="texto-degrade" id="typing"></span></h2>
-          <p class="slogan">Desenvolvendo hoje as soluções que transformarão o amanhã.</p>
+          <p class="rotulo">// lean + IA · resultado medido</p>
+          <h1>Lean e IA que aparecem<br />no <span class="destaque">OEE</span> e no <span class="destaque">EBITDA</span>.</h1>
+          <p class="slogan">
+            Sou Guilherme Joji, Engenheiro de Produção e Lean Six Sigma Black Belt.
+            Ajudo indústrias a eliminar perdas e a implantar IA onde ela realmente dá retorno.
+          </p>
+          <p class="typing-linha">Sou <span class="destaque" id="typing"></span></p>
+
+          <div class="acoes">
+            <a href="#casos" class="btn-primario">Ver casos</a>
+            <a href="#contato" class="btn-secundario">Conversar</a>
+          </div>
 
           <div class="social-icons">
-            <a href="https://github.com/GuilhermeJoji" class="github" target="_blank" rel="noopener" title="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/guilherme-joji/" class="linkedin" target="_blank" rel="noopener"
-              title="LinkedIn">
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="mailto:guijoji@gmail.com" class="gmail" title="E-mail">
-              <i class="fas fa-envelope"></i>
-            </a>
+            <a href="https://www.linkedin.com/in/guilherme-joji/" target="_blank" rel="noopener" title="LinkedIn"
+              aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/GuilhermeJoji" target="_blank" rel="noopener" title="GitHub"
+              aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="mailto:guijoji@gmail.com" title="E-mail" aria-label="E-mail"><i class="fas fa-envelope"
+                aria-hidden="true"></i></a>
           </div>
         </div>
 
         <div class="image-conteiner slide-in-right">
-          <img id="animated-photo" src="img/minhafotoprofissional2.PNG" alt="Foto de Guilherme Joji" />
+          <img src="img/minhafotoprofissional2.PNG" alt="Foto de Guilherme Joji" />
         </div>
       </div>
 
@@ -76,145 +82,149 @@
       </a>
     </section>
 
-    <div class="background-color">
+    <!-- SOBRE -->
+    <div class="fundo-alt">
       <section id="sobre" class="secao">
         <div class="conteudo">
           <div class="texto-sobre">
-            <h2 class="title">Sobre <span class="texto-degrade">mim</span></h2>
+            <p class="rotulo">// sobre</p>
+            <h2>Do chão de fábrica à decisão gerencial</h2>
             <hr class="linha-elegante" />
 
             <p>
-              Sou <strong class="texto-degrade">Guilherme Joji</strong>,
-              <strong class="texto-degrade">Engenheiro de Produção</strong> e
-              <strong class="texto-degrade">Lean Six Sigma Black Belt</strong>, com formação técnica em
-              <strong class="texto-degrade">Mecatrônica</strong>. :contentReference[oaicite:1]{index=1}
+              Sou <strong>Engenheiro de Produção</strong> e <strong>Lean Six Sigma Black Belt</strong>, com formação
+              técnica em Mecatrônica. Sou mestrando em Engenharia de Produção na Unisinos, com formação complementar
+              em negócios pela Universidade de Harvard e em análise de dados pela USP.
             </p>
 
             <p>
-              Atuo como <strong class="texto-degrade">Consultor em Melhoria Contínua</strong>, apoiando empresas —
-              especialmente <strong class="texto-degrade">indústrias, logística e serviços</strong> — a aumentarem
-              eficiência, reduzirem custos e acelerarem resultados. :contentReference[oaicite:2]{index=2}
+              Atuo como consultor em melhoria contínua para indústrias, logística e serviços. Meu trabalho vai da
+              eliminação de perdas e do aumento de produtividade no chão de fábrica ao redesenho de processos
+              administrativos com impacto na estrutura de custos.
             </p>
 
             <p>
-              Integro metodologias de <strong class="texto-degrade">Excelência Operacional</strong> (Lean, Six Sigma,
-              Kaizen, 5S) com <strong class="texto-degrade">Transformação Digital</strong> (RPA, IA e dados). Em um
-              projeto que liderei, ajudei uma empresa de logística a reduzir em
-              <strong class="texto-degrade">87%</strong> o tempo de execução de processos em
-              <strong class="texto-degrade">1 mês</strong>. :contentReference[oaicite:3]{index=3}
+              Integro Excelência Operacional (Lean, Six Sigma, Kaizen, 5S) com Transformação Digital (RPA, IA e
+              dados). Em um projeto que liderei, uma empresa de logística reduziu o tempo de execução de processos em
+              <span class="resultado">87%</span> em <span class="resultado">1 mês</span>.
             </p>
 
-            <a href="https://docs.google.com/document/d/1ryuu5a_9Y8PmaE-pu2jRdORm8a1GwxXf/edit?usp=drivesdk"
-              target="_blank" class="botao-cv" rel="noopener">
-              <i class="fa-solid fa-download"></i> Baixar Currículo
+            <a href="https://docs.google.com/document/d/1ryuu5a_9Y8PmaE-pu2jRdORm8a1GwxXf/view" target="_blank"
+              class="btn-primario" rel="noopener">
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Baixar currículo
             </a>
           </div>
 
-          <img class="imagem-sobre" src="img/iamac.PNG" alt="Foto / ilustração do Guilherme Joji" />
+          <img class="imagem-sobre" src="img/iamac.PNG" alt="Guilherme Joji trabalhando" />
         </div>
       </section>
     </div>
 
-    <section id="habilidades" class="sessao-habilidades secao">
-      <div class="glass">
-        <h2><span class="texto-degrade">Habilidades</span></h2>
-        <hr class="linha-elegante" />
-        <div class="habilidades-container">
-          <i class="fab fa-html5 html-icon" title="HTML"></i>
-          <i class="fab fa-css3-alt css-icon" title="CSS"></i>
-          <i class="fab fa-js-square js-icon" title="JavaScript"></i>
-          <i class="fab fa-github github-icon" title="GitHub"></i>
-          <i class="fab fa-git-alt git-icon" title="Git"></i>
-        </div>
-      </div>
-    </section>
-
-    <section id="projetos" class="sessao-projetos secao">
-      <h2><span class="texto-degrade">Projetos</span></h2>
+    <!-- MÉTODO -->
+    <section id="metodo" class="secao sessao-metodo">
+      <p class="rotulo">// método</p>
+      <h2>Primeiro a perda sai. Depois a IA entra.</h2>
       <hr class="linha-elegante" />
 
-      <div class="projetos-container">
-        <div class="card-projeto">
-          <img src="img/captura de tela portifolio.png" alt="Portfólio Pessoal" />
-          <div class="descricao-projeto">
-            <p>Portfólio Pessoal — HTML, CSS e JavaScript, responsivo, navegação fluida e design moderno.</p>
-            <a href="#home" rel="noopener" title="Projeto Portfólio">🔗 Ver Projeto</a>
-          </div>
+      <div class="cards-metodo">
+        <div class="card">
+          <span class="numero-etapa">01</span>
+          <h3>Medir</h3>
+          <p>Linha de base antes de qualquer mudança: OEE, lead time, custo por unidade. Sem número, não há resultado
+            a provar.</p>
         </div>
-
-        <div class="card-projeto">
-          <img src="img/site assistenia tecnia jr.png" alt="Site Jr.Cell" title="Projeto assistência técnica" />
-          <div class="descricao-projeto">
-            <p>
-              Assistência Técnica Jr.Cell — Site institucional com foco em usabilidade, contato rápido e conversão.
-            </p>
-            <a href="https://jrcellassistencia.netlify.app/" target="_blank" rel="noopener">🔗 Ver Projeto</a>
-          </div>
+        <div class="card">
+          <span class="numero-etapa">02</span>
+          <h3>Eliminar perdas</h3>
+          <p>Lean e Six Sigma para atacar a causa raiz. Automatizar um processo com desperdício só deixa o
+            desperdício mais rápido.</p>
         </div>
-
-        <div class="card-projeto">
-          <img src="img/projeto citacoes.png" alt="Gerador de citações" />
-          <div class="descricao-projeto">
-            <p>Gerador de Citações — lógica JS, arrays, condições e manipulação do DOM.</p>
-            <a href="https://loohsilva.github.io/Gerador-cita-oes/" target="_blank" rel="noopener">🔗 Ver Projeto</a>
-          </div>
-        </div>
-
-        <div class="card-projeto">
-          <img src="img/projeto pizzaria.png" alt="Projeto Pizzaria" />
-          <div class="descricao-projeto">
-            <p>Site de Pizzaria — HTML/CSS com design responsivo e UX.</p>
-            <a href="https://loohsilva.github.io/Pizzaria-Alessios/" target="_blank" rel="noopener">🔗 Ver Projeto</a>
-          </div>
+        <div class="card">
+          <span class="numero-etapa">03</span>
+          <h3>Aplicar IA</h3>
+          <p>IA e RPA só onde o retorno é mensurável, adaptadas à realidade da operação e acompanhadas até o
+            resultado.</p>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="soft-skills-bg secao">
-      <div class="soft-skills">
-        <h2 class="texto-degrade">Soft Skills</h2>
+    <!-- CASOS -->
+    <div class="fundo-alt">
+      <section id="casos" class="secao sessao-casos">
+        <p class="rotulo">// casos</p>
+        <h2>Resultados medidos</h2>
         <hr class="linha-elegante" />
-        <p class="intro">Habilidades que me ajudam a trabalhar bem em qualquer time e projeto.</p>
-        <ul class="soft-list">
-          <li><strong>Comunicação clara:</strong> explico ideias com objetividade.</li>
-          <li><strong>Trabalho em equipe:</strong> colaboração real e respeito.</li>
-          <li><strong>Resiliência:</strong> aprendo com erros e evoluo rápido.</li>
-          <li><strong>Organização:</strong> rotina e entregas consistentes.</li>
-          <li><strong>Proatividade:</strong> tomo iniciativa e resolvo.</li>
-          <li><strong>Empatia:</strong> tecnologia feita para pessoas.</li>
-        </ul>
-      </div>
-    </section>
 
-    <section id="contato" class="secao">
-      <h2 class="titulo-contato"><span class="texto-degrade">Entre em Contato</span></h2>
+        <div class="cards-casos">
+          <div class="card card-caso">
+            <p class="setor">Logística</p>
+            <p class="numero-caso resultado">−87%</p>
+            <p class="metrica">tempo de execução de processos</p>
+            <p class="prazo">em 1 mês</p>
+          </div>
+
+          <!--
+          MODELO PARA NOVOS CASOS (use só casos reais, anonimizados e com autorização):
+          <div class="card card-caso">
+            <p class="setor">Setor do cliente</p>
+            <p class="numero-caso resultado">+X p.p.</p>
+            <p class="metrica">o que foi medido (ex.: OEE da linha de envase)</p>
+            <p class="prazo">em quanto tempo</p>
+          </div>
+          -->
+        </div>
+      </section>
+    </div>
+
+    <!-- COMPETÊNCIAS -->
+    <section id="competencias" class="secao sessao-competencias">
+      <p class="rotulo">// competências</p>
+      <h2>Ferramentas que uso</h2>
       <hr class="linha-elegante" />
 
-      <div class="formulario-container">
+      <ul class="chips">
+        <li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> OEE</li>
+        <li><i class="fa-solid fa-gears" aria-hidden="true"></i> Lean</li>
+        <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Six Sigma</li>
+        <li><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Kaizen</li>
+        <li><i class="fa-solid fa-table-cells" aria-hidden="true"></i> 5S</li>
+        <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligência Artificial</li>
+        <li><i class="fa-solid fa-robot" aria-hidden="true"></i> RPA</li>
+        <li><i class="fa-solid fa-database" aria-hidden="true"></i> Análise de dados</li>
+      </ul>
+    </section>
+
+    <!-- CONTATO -->
+    <div class="fundo-alt">
+      <section id="contato" class="secao">
+        <p class="rotulo">// contato</p>
+        <h2>Vamos conversar sobre a sua operação</h2>
+        <hr class="linha-elegante" />
+
         <form id="formContato">
-          <label for="nome">Nome:</label>
-          <input type="text" id="nome" name="nome" required placeholder="Digite seu nome" />
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" required placeholder="Seu nome" />
 
-          <label for="email">E-mail:</label>
-          <input type="email" id="email" name="email" required placeholder="Digite seu e-mail" />
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required placeholder="seu@email.com" />
 
-          <label for="mensagem">Mensagem:</label>
-          <textarea id="mensagem" name="mensagem" required placeholder="Digite sua mensagem"></textarea>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" required
+            placeholder="Conte brevemente o desafio da sua operação"></textarea>
 
-          <button type="submit" class="btn-contato" onclick="enviarWhatsApp(event)">
-            Enviar para WhatsApp
+          <button type="submit" class="btn-primario">
+            <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar pelo WhatsApp
           </button>
         </form>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer>
-    <p>Copyright © 2026 by Guilherme Joji</p>
+    <p>© 2026 Guilherme Joji · Lean + IA com resultado medido</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
   <script src="script.js"></script>
 </body>
 
