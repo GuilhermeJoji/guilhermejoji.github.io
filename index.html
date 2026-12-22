@@ -19,7 +19,7 @@
 
 <body>
   <header class="header-entrada">
-    <a href="#home" class="logo" aria-label="Início"><span class="logo-gj">GJ</span></a>
+    <a href="#home" class="logo" aria-label="Início"><span class="texto-degrade">GJ.</span></a>
 
     <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">☰</button>
     <div class="menu-overlay" id="menu-overlay" onclick="toggleMenu()"></div>
@@ -31,7 +31,7 @@
         <li><a href="#metodo" onclick="toggleMenu()">Método</a></li>
         <li><a href="#casos" onclick="toggleMenu()">Casos</a></li>
         <li><a href="#competencias" onclick="toggleMenu()">Competências</a></li>
-        <li><a class="btn-destaque" href="#contato" onclick="toggleMenu()">Contato</a></li>
+        <li><a class="btn-contato-nav" href="#contato" onclick="toggleMenu()">Contato</a></li>
       </ul>
     </nav>
 
@@ -40,22 +40,25 @@
       <li><a href="#metodo">Método</a></li>
       <li><a href="#casos">Casos</a></li>
       <li><a href="#competencias">Competências</a></li>
-      <li><a class="btn-destaque" href="#contato">Contato</a></li>
+      <li><a class="btn-contato-nav" href="#contato">Contato</a></li>
     </ul>
   </header>
 
   <main>
     <!-- HOME -->
     <section id="home" class="secao-home">
+      <div id="particles-js"></div>
+
       <div class="home-container">
         <div class="topo-site slide-in-left">
           <p class="rotulo">// lean + IA · resultado medido</p>
-          <h1>Lean e IA que aparecem<br />no <span class="destaque">OEE</span> e no <span class="destaque">EBITDA</span>.</h1>
+          <h1>Lean e IA que aparecem<br />no <span class="texto-degrade">OEE</span> e no <span
+              class="texto-degrade">EBITDA</span>.</h1>
           <p class="slogan">
             Sou Guilherme Joji, Engenheiro de Produção e Lean Six Sigma Black Belt.
             Ajudo indústrias a eliminar perdas e a implantar IA onde ela realmente dá retorno.
           </p>
-          <p class="typing-linha">Sou <span class="destaque" id="typing"></span></p>
+          <p class="typing-linha">Sou <span class="texto-degrade" id="typing"></span></p>
 
           <div class="acoes">
             <a href="#casos" class="btn-primario">Ver resultados</a>
@@ -88,7 +91,7 @@
         <div class="conteudo">
           <div class="texto-sobre">
             <p class="rotulo">// sobre</p>
-            <h2>Do chão de fábrica à decisão gerencial</h2>
+            <h2>Do chão de fábrica à <span class="texto-degrade">decisão gerencial</span></h2>
             <hr class="linha-elegante" />
 
             <p>
@@ -124,7 +127,7 @@
     <!-- MÉTODO -->
     <section id="metodo" class="secao sessao-metodo">
       <p class="rotulo">// método</p>
-      <h2>Primeiro a perda sai. Depois a IA entra.</h2>
+      <h2>Primeiro a perda sai. Depois a <span class="texto-degrade">IA</span> entra.</h2>
       <hr class="linha-elegante" />
 
       <div class="cards-metodo">
@@ -153,21 +156,21 @@
     <div class="fundo-alt">
       <section id="casos" class="secao sessao-casos">
         <p class="rotulo">// casos</p>
-        <h2>Resultado medido</h2>
+        <h2>Resultado <span class="texto-degrade">medido</span></h2>
         <hr class="linha-elegante" />
 
         <div class="card card-caso">
           <div class="caso-numero">
             <p class="setor">Logística</p>
-            <p class="numero-caso resultado">−87%</p>
+            <p class="numero-caso resultado texto-degrade">−87%</p>
             <p class="metrica">no tempo de execução de processos</p>
             <p class="prazo">em 1 mês</p>
           </div>
           <div class="caso-texto">
-            <h3>Processos que levavam horas passaram a levar minutos</h3>
+            <h3>Projeto em empresa de logística</h3>
             <p>
-              Projeto que liderei em uma empresa de logística, combinando a análise de processos do Lean com
-              automação. Primeiro mapeamos e eliminamos as etapas sem valor; depois automatizamos o que restou.
+              Projeto que liderei integrando Excelência Operacional e Transformação Digital. Em um mês, o tempo de
+              execução dos processos caiu 87%.
             </p>
           </div>
         </div>
@@ -177,7 +180,7 @@
     <!-- COMPETÊNCIAS -->
     <section id="competencias" class="secao sessao-competencias">
       <p class="rotulo">// competências</p>
-      <h2>Ferramentas que uso</h2>
+      <h2>Ferramentas que <span class="texto-degrade">uso</span></h2>
       <hr class="linha-elegante" />
 
       <ul class="chips">
@@ -196,7 +199,7 @@
     <div class="fundo-alt">
       <section id="contato" class="secao">
         <p class="rotulo">// contato</p>
-        <h2>Vamos conversar sobre a sua operação</h2>
+        <h2>Vamos conversar sobre a sua <span class="texto-degrade">operação</span></h2>
         <hr class="linha-elegante" />
 
         <form id="formContato">
@@ -223,6 +226,7 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
   <script src="script.js"></script>
 </body>
 
