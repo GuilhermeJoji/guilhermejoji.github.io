@@ -10,14 +10,20 @@ const CONFIG = {
   frasesDigitando: [
     "Engenheiro de Produção",
     "Lean Six Sigma Black Belt",
-    "especialista em IA aplicada à indústria",
-    "focado em OEE e EBITDA"
-  ]
+    "Consultor em Melhoria Contínua",
+    "Excelência Operacional",
+    "Transformação Digital & IA"
+  ],
+
+  // Cor das partículas animadas do fundo do topo.
+  corParticulas: "#1e90ff"
 };
 
 /* ========================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
+  const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   // MENU MOBILE
   const menu = document.getElementById("nav-menu");
   const overlay = document.getElementById("menu-overlay");
@@ -28,22 +34,45 @@ document.addEventListener("DOMContentLoaded", () => {
     overlay.classList.toggle("active");
   };
 
-  // TEXTO DIGITANDO (fica fixo para quem pede menos movimento no sistema)
-  const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // TEXTO DIGITANDO
   const alvoTyping = document.getElementById("typing");
-
   if (alvoTyping) {
     if (window.Typed && !menosMovimento) {
       new Typed("#typing", {
         strings: CONFIG.frasesDigitando,
-        typeSpeed: 60,
-        backSpeed: 35,
-        backDelay: 1600,
+        typeSpeed: 70,
+        backSpeed: 40,
         loop: true
       });
     } else {
       alvoTyping.textContent = CONFIG.frasesDigitando[1];
     }
+  }
+
+  // PARTÍCULAS DO FUNDO
+  if (window.particlesJS && !menosMovimento) {
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 60, density: { enable: true, value_area: 800 } },
+        color: { value: CONFIG.corParticulas },
+        shape: { type: "circle" },
+        opacity: { value: 0.55 },
+        size: { value: 3, random: true },
+        line_linked: { enable: true, distance: 150, color: CONFIG.corParticulas, opacity: 0.35, width: 1 },
+        move: { enable: true, speed: 2 }
+      },
+      interactivity: {
+        events: {
+          onhover: { enable: true, mode: "repulse" },
+          onclick: { enable: true, mode: "push" }
+        },
+        modes: {
+          repulse: { distance: 120 },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
   }
 
   // FORMULÁRIO → WHATSAPP
