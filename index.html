@@ -34,12 +34,14 @@
       --texto-2: #A8AEB8;
       --linha: rgba(255, 255, 255, 0.08);
 
-      --azul: #1F6FD1;
+      --azul: #1F6FD1;          /* botões (texto branco legível) e linhas */
       --azul-hover: #185DB5;
-      --azul-claro: #5B9BF0;
+      --azul-claro: #5B9BF0;    /* links, ícones e destaques sobre o fundo escuro */
 
-      --degrade-inicio: #1e90ff;
-      --degrade-fim: #00ff7f;
+      --degrade-inicio: #1e90ff; /* degradê: só logo, OEE/EBITDA e números de resultado */
+      --degrade-fim: #4FB8A8;
+
+      --ambar: #F0A04B;         /* destaque único: botão Contato do menu */
 
       --fonte: 'IBM Plex Sans', sans-serif;
       --fonte-mono: 'IBM Plex Mono', monospace;
@@ -78,13 +80,17 @@
       font-weight: 600;
     }
 
-    /* =================== DEGRADÊ =================== */
+    /* =================== DESTAQUES =================== */
     .texto-degrade {
       background: linear-gradient(90deg, var(--degrade-inicio), var(--degrade-fim));
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: transparent;
       color: transparent;
+    }
+
+    .destaque {
+      color: var(--azul-claro);
     }
 
     /* =================== UTIL =================== */
@@ -110,9 +116,9 @@
     }
 
     .linha-elegante {
-      width: 80px;
+      width: 60px;
       height: 3px;
-      background: linear-gradient(90deg, var(--degrade-inicio), var(--degrade-fim));
+      background: var(--azul);
       border: 0;
       margin: 14px 0 28px;
     }
@@ -158,14 +164,14 @@
     .btn-contato-nav {
       padding: 8px 14px;
       border-radius: 10px;
-      background: rgba(30, 144, 255, 0.12);
-      border: 1px solid rgba(30, 144, 255, 0.35);
-      color: var(--texto) !important;
-      font-weight: 500;
+      background: var(--ambar);
+      color: var(--fundo) !important;
+      font-weight: 600;
+      transition: filter 0.2s;
     }
 
     .btn-contato-nav:hover {
-      background: rgba(30, 144, 255, 0.22);
+      filter: brightness(1.08);
       text-decoration: none;
     }
 
@@ -201,12 +207,12 @@
       align-items: center;
     }
 
-    .links-desktop li a {
+    .links-desktop li a:not(.btn-contato-nav) {
       font-weight: 500;
       color: var(--texto-2);
     }
 
-    .links-desktop li a:hover {
+    .links-desktop li a:not(.btn-contato-nav):hover {
       color: var(--texto);
       text-decoration: none;
     }
@@ -336,8 +342,8 @@
       display: block;
       width: 10px;
       height: 10px;
-      border-bottom: 2px solid var(--degrade-inicio);
-      border-right: 2px solid var(--degrade-inicio);
+      border-bottom: 2px solid var(--azul-claro);
+      border-right: 2px solid var(--azul-claro);
       transform: rotate(45deg);
       margin: 5px auto;
       animation: bounce 1.5s infinite;
@@ -511,7 +517,7 @@
     }
 
     .chips li i {
-      color: var(--degrade-inicio);
+      color: var(--azul-claro);
     }
 
     /* =================== CONTATO =================== */
@@ -609,7 +615,7 @@
         gap: 20px;
       }
 
-      .nav ul li a {
+      .nav ul li a:not(.btn-contato-nav) {
         color: var(--texto);
       }
 
@@ -704,7 +710,7 @@
             Sou Guilherme Joji, Engenheiro de Produção e Lean Six Sigma Black Belt.
             Ajudo indústrias a eliminar perdas e a implantar IA onde ela realmente dá retorno.
           </p>
-          <p class="typing-linha">Sou <span class="texto-degrade" id="typing"></span></p>
+          <p class="typing-linha">Sou <span class="destaque" id="typing"></span></p>
 
           <div class="acoes">
             <a href="#casos" class="btn-primario">Ver resultados</a>
@@ -737,7 +743,7 @@
         <div class="conteudo">
           <div class="texto-sobre">
             <p class="rotulo">// sobre</p>
-            <h2>Do chão de fábrica à <span class="texto-degrade">decisão gerencial</span></h2>
+            <h2>Do chão de fábrica à decisão gerencial</h2>
             <hr class="linha-elegante" />
 
             <p>
@@ -773,7 +779,7 @@
     <!-- MÉTODO -->
     <section id="metodo" class="secao sessao-metodo">
       <p class="rotulo">// método</p>
-      <h2>Primeiro a perda sai. Depois a <span class="texto-degrade">IA</span> entra.</h2>
+      <h2>Primeiro a perda sai. Depois a IA entra.</h2>
       <hr class="linha-elegante" />
 
       <div class="cards-metodo">
@@ -802,7 +808,7 @@
     <div class="fundo-alt">
       <section id="casos" class="secao sessao-casos">
         <p class="rotulo">// casos</p>
-        <h2>Resultado <span class="texto-degrade">medido</span></h2>
+        <h2>Resultado medido</h2>
         <hr class="linha-elegante" />
 
         <div class="card card-caso">
@@ -826,7 +832,7 @@
     <!-- COMPETÊNCIAS -->
     <section id="competencias" class="secao sessao-competencias">
       <p class="rotulo">// competências</p>
-      <h2>Ferramentas que <span class="texto-degrade">uso</span></h2>
+      <h2>Ferramentas que uso</h2>
       <hr class="linha-elegante" />
 
       <ul class="chips">
@@ -845,7 +851,7 @@
     <div class="fundo-alt">
       <section id="contato" class="secao">
         <p class="rotulo">// contato</p>
-        <h2>Vamos conversar sobre a sua <span class="texto-degrade">operação</span></h2>
+        <h2>Vamos conversar sobre a sua operação</h2>
         <hr class="linha-elegante" />
 
         <form id="formContato">
