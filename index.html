@@ -592,18 +592,46 @@
       color: var(--azul-claro);
     }
 
-    .card-caso {
-      display: grid;
-      grid-template-columns: minmax(200px, 280px) 1fr;
-      gap: 32px;
-      align-items: center;
-      max-width: 900px;
-      padding: 32px;
+    /* =================== CASOS =================== */
+    .filtros-casos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
     }
 
-    .caso-numero {
-      border-right: 1px solid var(--linha);
-      padding-right: 32px;
+    .filtro-caso {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: transparent;
+      color: var(--texto-2);
+      font-family: var(--fonte);
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.25s, border-color 0.25s, color 0.25s;
+    }
+
+    .filtro-caso:hover {
+      border-color: var(--azul-claro);
+      color: var(--texto);
+    }
+
+    .filtro-caso[aria-pressed="true"] {
+      background: var(--azul);
+      border-color: var(--azul);
+      color: #ffffff;
+    }
+
+    .cards-casos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+      gap: 20px;
+    }
+
+    .card-caso[hidden] {
+      display: none;
     }
 
     .card-caso .setor {
@@ -614,7 +642,7 @@
 
     .card-caso .numero-caso {
       width: fit-content;
-      font-size: 56px;
+      font-size: 38px;
       line-height: 1.1;
       margin: 10px 0 6px;
     }
@@ -623,17 +651,39 @@
       color: var(--texto);
     }
 
-    .card-caso .prazo {
-      font-family: var(--fonte-mono);
-      font-size: 14px;
+    .card-caso h3 {
+      font-size: 18px;
+      margin: 16px 0 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--linha);
     }
 
-    .caso-texto h3 {
-      margin-top: 0;
+    .outros-projetos {
+      margin-top: 48px;
     }
 
-    .caso-texto p + p {
-      margin-top: 12px;
+    .outros-projetos > h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .outros-projetos ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      column-gap: 40px;
+    }
+
+    .outros-projetos li {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--linha);
+      color: var(--texto-2);
+    }
+
+    .outros-projetos li strong {
+      display: block;
+      color: var(--texto);
+      font-weight: 500;
     }
 
     /* =================== COMPETÊNCIAS =================== */
@@ -824,19 +874,6 @@
       }
 
       #sobre .conteudo { flex-direction: column; }
-
-      .card-caso {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding: 24px;
-      }
-
-      .caso-numero {
-        border-right: none;
-        border-bottom: 1px solid var(--linha);
-        padding-right: 0;
-        padding-bottom: 20px;
-      }
     }
 
     /* Respeita quem pede menos movimento no sistema */
@@ -1003,38 +1040,200 @@
       </div>
     </section>
 
-    <!-- CASOS -->
+    <!-- CASOS
+         Para incluir um caso: copie um bloco <article> e ajuste os textos.
+         Em data-temas, use um ou mais: destaque producao custos logistica administrativo ia -->
     <div class="fundo-alt">
       <section id="casos" class="secao sessao-casos">
         <p class="rotulo">// resultados</p>
-        <h2>Economia de tempo comprovada em processos logísticos</h2>
+        <h2>Resultados em produção, custos, logística e administrativo</h2>
         <hr class="linha-elegante" />
+        <p class="intro-secao">Projetos em que atuei na liderança ou na execução. Os nomes das empresas são mantidos em
+          sigilo.</p>
 
-        <div class="card card-caso">
-          <div class="caso-numero">
+        <div class="filtros-casos" id="filtros-casos" role="group" aria-label="Filtrar resultados por área">
+          <button type="button" class="filtro-caso" data-filtro="destaque" aria-pressed="true">Destaques</button>
+          <button type="button" class="filtro-caso" data-filtro="producao" aria-pressed="false">Produção</button>
+          <button type="button" class="filtro-caso" data-filtro="custos" aria-pressed="false">Custos</button>
+          <button type="button" class="filtro-caso" data-filtro="logistica" aria-pressed="false">Logística</button>
+          <button type="button" class="filtro-caso" data-filtro="administrativo"
+            aria-pressed="false">Administrativo</button>
+          <button type="button" class="filtro-caso" data-filtro="ia" aria-pressed="false">IA e automação</button>
+          <button type="button" class="filtro-caso" data-filtro="todos" aria-pressed="false">Todos</button>
+        </div>
+
+        <div class="cards-casos">
+          <article class="card card-caso" data-temas="destaque producao custos ia">
+            <p class="setor">Metalurgia</p>
+            <p class="numero-caso resultado texto-degrade">R$ 2,4 mi</p>
+            <p class="metrica">de ganho por ano com menor consumo de zinco</p>
+            <h3>IA no processo de galvanização</h3>
+            <p>Implantação de IA para reduzir o consumo de zinco durante a galvanização.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="destaque producao">
+            <p class="setor">Bens de consumo</p>
+            <p class="numero-caso resultado texto-degrade">24,3%</p>
+            <p class="metrica">de aumento na produtividade</p>
+            <h3>Gestão do posto de trabalho e OEE</h3>
+            <p>Implantação da gestão do posto de trabalho e do OEE para orientar as melhorias na produção.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="destaque administrativo">
+            <p class="setor">Setor financeiro</p>
+            <p class="numero-caso resultado texto-degrade">97,8%</p>
+            <p class="metrica">de redução no lead time: de 1 ano para 8 dias</p>
+            <h3>Lean Office em processo administrativo</h3>
+            <p>Redesenho do processo, com mais de 24% de redução no número de atividades.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="destaque custos administrativo">
+            <p class="setor">Energia</p>
+            <p class="numero-caso resultado texto-degrade">+R$ 270 mi</p>
+            <p class="metrica">de redução no valor pago e não coletado</p>
+            <h3>Controle de compras pagas e não coletadas</h3>
+            <p>Melhoria dos controles sobre produtos já pagos que ainda não tinham sido retirados.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="destaque logistica custos">
+            <p class="setor">Alimentos</p>
+            <p class="numero-caso resultado texto-degrade">71%</p>
+            <p class="metrica">menos viagens pagas por dia: de 7 para 2</p>
+            <h3>Roteirização de entregas</h3>
+            <p>Novo desenho das rotas de entrega, com economia de mais de R$ 800 mil por ano.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="destaque logistica">
             <p class="setor">Logística</p>
             <p class="numero-caso resultado texto-degrade">87%</p>
-            <p class="metrica">de economia de tempo nos processos</p>
-            <p class="prazo">em 1 mês</p>
-          </div>
-          <div class="caso-texto">
-            <h3>Empresa de logística economiza 87% do tempo de processo</h3>
-            <!-- COMPLETAR: se puder, diga aqui qual era o processo e quantas horas ele levava antes. -->
-            <p>
-              <strong>Desafio:</strong> reduzir o tempo gasto na execução dos processos.
-            </p>
-            <p>
-              <strong>Solução:</strong> liderei um projeto que integrou Excelência Operacional e Transformação
-              Digital.
-            </p>
-            <p>
-              <strong>Resultado:</strong> em um mês, os processos passaram a consumir 87% menos tempo.
-            </p>
-          </div>
+            <p class="metrica">de economia de tempo nos processos em 1 mês</p>
+            <h3>Excelência Operacional e Transformação Digital</h3>
+            <p>Projeto que integrou as duas frentes para reduzir o tempo gasto na execução dos processos.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="producao custos">
+            <p class="setor">Metalurgia</p>
+            <p class="numero-caso resultado texto-degrade">R$ 1,25 mi</p>
+            <p class="metrica">de redução de custos por ano</p>
+            <h3>Kaizen na galvanização</h3>
+            <p>Kaizen para reduzir o consumo de zinco no processo produtivo.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="producao">
+            <p class="setor">Alimentos</p>
+            <p class="numero-caso resultado texto-degrade">27%</p>
+            <p class="metrica">de aumento na produtividade</p>
+            <h3>PCP com Teoria das Restrições</h3>
+            <p>Planejamento e controle da produção organizados a partir do gargalo da operação.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="producao">
+            <p class="setor">Autopeças</p>
+            <p class="numero-caso resultado texto-degrade">27%</p>
+            <p class="metrica">de aumento na produtividade</p>
+            <h3>Kaizen de produtividade</h3>
+            <p>Projeto Kaizen voltado a produzir mais com menos desperdício.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="producao">
+            <p class="setor">Calçados</p>
+            <p class="numero-caso resultado texto-degrade">13%</p>
+            <p class="metrica">de aumento na produtividade</p>
+            <h3>Lean na produção</h3>
+            <p>Aplicação de metodologias Lean para aumentar a produtividade da fábrica.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="custos">
+            <p class="setor">Varejo de moda</p>
+            <p class="numero-caso resultado texto-degrade">+19%</p>
+            <p class="metrica">de economia média</p>
+            <h3>Sistema de custeio de fornecedores</h3>
+            <p>Estimativa de custo e margem de cada fornecedor.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="custos">
+            <p class="setor">Alimentos</p>
+            <p class="numero-caso resultado texto-degrade">+33%</p>
+            <p class="metrica">de redução no descarte de produtos</p>
+            <h3>Previsão de demanda</h3>
+            <p>Produção mais próxima da demanda, com economia de R$ 275 mil por ano em uma única unidade.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="logistica">
+            <p class="setor">Metalurgia</p>
+            <p class="numero-caso resultado texto-degrade">19,6%</p>
+            <p class="metrica">de redução no tempo gate to gate</p>
+            <h3>Kaizen na logística</h3>
+            <p>Melhoria dos tempos de carregamento e descarregamento, da entrada à saída do veículo.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="administrativo">
+            <p class="setor">Energia</p>
+            <p class="numero-caso resultado texto-degrade">29%</p>
+            <p class="metrica">de redução de FTE no back-office</p>
+            <h3>Lean Office em toda a empresa</h3>
+            <p>Projeto aplicado ao back-office administrativo de toda a empresa.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="administrativo">
+            <p class="setor">Logística</p>
+            <p class="numero-caso resultado texto-degrade">43%</p>
+            <p class="metrica">de redução na equipe administrativo-financeira</p>
+            <h3>Reestruturação administrativo-financeira</h3>
+            <p>Projeto piloto conduzido em operações de mais de um país.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="administrativo">
+            <p class="setor">Grupo empresarial</p>
+            <p class="numero-caso resultado texto-degrade">37%</p>
+            <p class="metrica">de redução no lead time do fechamento</p>
+            <h3>Fechamento de contingências jurídicas</h3>
+            <p>Nova barreira de verificação corrige os valores antes da publicação: zero erros de valor publicados.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="ia administrativo">
+            <p class="setor">Logística</p>
+            <p class="numero-caso resultado texto-degrade">95%</p>
+            <p class="metrica">menos tempo para consolidar informações</p>
+            <h3>Automação da consolidação de dados</h3>
+            <p>Consolidação automática das informações da empresa, incluindo a parte financeira.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="ia administrativo">
+            <p class="setor">Serviços</p>
+            <p class="numero-caso resultado texto-degrade">76%</p>
+            <p class="metrica">menos tempo no mapeamento de processos</p>
+            <h3>SaaS com IA para mapear processos</h3>
+            <p>21 processos mapeados em 5 dias, contra uma estimativa de 21 dias no método tradicional.</p>
+          </article>
+
+          <article class="card card-caso" data-temas="ia">
+            <p class="setor">Moda</p>
+            <p class="numero-caso resultado texto-degrade">75%</p>
+            <p class="metrica">de redução no lead time: de 4 dias para 1</p>
+            <h3>IA para desenvolvimento de estampas</h3>
+            <p>Sistema de IA que apoia a equipe na criação de estampas.</p>
+          </article>
+        </div>
+
+        <div class="outros-projetos">
+          <h3>Outros projetos entregues</h3>
+          <ul>
+            <li><strong>IA para prever o custo de peças de roupa</strong> Estima o custo pela composição da peça, ainda
+              na criação, e reduz o retrabalho por reprovação de custo.</li>
+            <li><strong>Planejamento de nova unidade industrial</strong> Análise de capacidade e demanda para definir
+              máquinas, recursos e layout, considerando a demanda atual e a futura.</li>
+            <li><strong>Escolas industriais</strong> Criação da estrutura, das capacitações e dos vídeos para empresas
+              da indústria e da logística.</li>
+            <li><strong>Custeio padrão para implantação de ERP</strong> Desenvolvimento das tarifas padrão de custeio
+              usadas no novo sistema.</li>
+            <li><strong>Governança de TI</strong> Modelo de gestão de identidade e acessos para um grupo
+              empresarial.</li>
+          </ul>
         </div>
 
         <div class="cta-secao">
-          <a href="#contato" class="btn-primario">Quero economizar tempo na minha operação</a>
+          <a href="#contato" class="btn-primario">Quero resultados na minha operação</a>
         </div>
       </section>
     </div>
@@ -1209,6 +1408,26 @@
         menu.classList.toggle("active");
         overlay.classList.toggle("active");
       };
+
+      // FILTRO DOS CASOS
+      const botoesFiltro = document.querySelectorAll("#filtros-casos .filtro-caso");
+      const cardsCasos = document.querySelectorAll(".card-caso");
+
+      const filtrarCasos = (filtro) => {
+        botoesFiltro.forEach((botao) => {
+          botao.setAttribute("aria-pressed", String(botao.dataset.filtro === filtro));
+        });
+        cardsCasos.forEach((card) => {
+          const temas = card.dataset.temas.split(" ");
+          card.hidden = filtro !== "todos" && !temas.includes(filtro);
+        });
+      };
+
+      botoesFiltro.forEach((botao) => {
+        botao.addEventListener("click", () => filtrarCasos(botao.dataset.filtro));
+      });
+
+      filtrarCasos("destaque"); // aba que abre primeiro
 
       // TEXTO DIGITANDO
       const alvoTyping = document.getElementById("typing");
