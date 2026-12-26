@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!--
+  ============================================================
+  SITE GUILHERME JOJI — DIAGNÓSTICO
+  Para mudar WhatsApp ou planilha: procure "CONFIGURAÇÕES".
+  Para mudar perguntas e recomendações: procure "PERGUNTAS".
+  Quando tiver domínio: procure "DOMÍNIO" logo abaixo.
+  ============================================================
+-->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnóstico gratuito: o que melhorar na sua empresa | Guilherme Joji</title>
+  <meta name="description"
+    content="Responda 12 perguntas e veja na hora a nota da sua empresa em indicadores, metas, processos, qualidade, planejamento e tecnologia, com as prioridades de melhoria." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="O que a sua empresa precisa melhorar primeiro?" />
+  <meta property="og:description" content="Diagnóstico gratuito com 12 perguntas e resultado na hora." />
+
+  <!-- DOMÍNIO: quando tiver o endereço, troque SEU-DOMINIO e apague as marcas de comentário das 2 linhas abaixo.
+  <link rel="canonical" href="https://SEU-DOMINIO/diagnostico.html" />
+  <meta property="og:url" content="https://SEU-DOMINIO/diagnostico.html" />
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --fundo: #0b0b0f;
+      --fundo-2: #0f0f15;
+      --texto: #F2F2F0;
+      --texto-2: #A8AEB8;
+      --linha: rgba(255, 255, 255, 0.10);
+      --azul: #1F6FD1;
+      --azul-hover: #185DB5;
+      --azul-claro: #5B9BF0;
+      --degrade-inicio: #6FE0CB;
+      --degrade-fim: #2A7DE1;
+      --ambar: #F0A04B;
+      --fonte: 'IBM Plex Sans', sans-serif;
+      --fonte-mono: 'IBM Plex Mono', monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--fundo);
+      color: var(--texto);
+      font-family: var(--fonte);
+      line-height: 1.6;
+    }
+
+    a { color: var(--azul-claro); }
+
+    h1, h2, h3 { line-height: 1.25; font-weight: 600; }
+
+    [hidden] { display: none !important; }
+
+    :focus-visible {
+      outline: 2px solid var(--azul-claro);
+      outline-offset: 2px;
+    }
+
+    [tabindex="-1"]:focus { outline: none; }
+
+    .texto-degrade {
+      background: linear-gradient(90deg, var(--degrade-inicio), var(--degrade-fim));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    /* =================== TOPO =================== */
+    .topo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 50px;
+      background: var(--fundo-2);
+      border-bottom: 1px solid var(--linha);
+    }
+
+    .topo a { text-decoration: none; }
+
+    .logo { font-size: 26px; font-weight: 600; }
+
+    .voltar-site { color: var(--texto-2); font-weight: 500; }
+
+    .voltar-site:hover { color: var(--texto); }
+
+    /* =================== CONTEÚDO =================== */
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    .rotulo {
+      font-family: var(--fonte-mono);
+      font-size: 14px;
+      color: var(--azul-claro);
+      margin-bottom: 10px;
+    }
+
+    h1 { font-size: 40px; margin-bottom: 16px; }
+
+    h2 { font-size: 28px; }
+
+    .apoio { color: var(--texto-2); max-width: 640px; }
+
+    .campo {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 28px 0;
+      max-width: 420px;
+    }
+
+    label { font-size: 15px; color: var(--texto-2); }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: #17171f;
+      color: var(--texto);
+      font-family: var(--fonte);
+      font-size: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--azul);
+      background: var(--azul);
+      color: #ffffff;
+      font-family: var(--fonte);
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .btn:hover { background: var(--azul-hover); }
+
+    .btn-vazado {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.25);
+      color: var(--texto);
+    }
+
+    .btn-vazado:hover { background: transparent; border-color: var(--azul-claro); }
+
+    .atalho { margin-top: 24px; font-size: 15px; color: var(--texto-2); }
+
+    /* =================== PERGUNTAS =================== */
+    .barra {
+      height: 6px;
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.10);
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+
+    .barra > div {
+      height: 100%;
+      width: 0;
+      background: var(--azul-claro);
+      transition: width 0.3s;
+    }
+
+    .opcoes {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .opcao {
+      text-align: left;
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--texto);
+      font-family: var(--fonte);
+      font-size: 16px;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .opcao:hover { border-color: var(--azul-claro); }
+
+    .opcao[aria-pressed="true"] {
+      border-color: var(--azul-claro);
+      background: rgba(31, 111, 209, 0.22);
+    }
+
+    /* =================== RESULTADO =================== */
+    .nota-geral {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin: 20px 0 8px;
+    }
+
+    .nota-geral .numero {
+      font-family: var(--fonte-mono);
+      font-size: 60px;
+      font-weight: 500;
+      line-height: 1.1;
+    }
+
+    .nota-geral .nivel { font-size: 20px; font-weight: 500; }
+
+    .bloco { margin-top: 44px; }
+
+    .bloco h2 { font-size: 24px; margin-bottom: 18px; }
+
+    .dimensao { margin-bottom: 18px; }
+
+    .dimensao .linha-nome {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .dimensao .valor { font-family: var(--fonte-mono); }
+
+    .trilho {
+      height: 10px;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.10);
+      overflow: hidden;
+    }
+
+    .trilho > div { height: 100%; background: var(--azul-claro); }
+
+    .dimensao.prioridade .trilho > div { background: var(--ambar); }
+
+    .dimensao.prioridade .valor { color: var(--ambar); }
+
+    .card {
+      padding: 22px;
+      border: 1px solid var(--linha);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      margin-bottom: 16px;
+    }
+
+    .card h3 { font-size: 19px; margin-bottom: 8px; }
+
+    .card p { color: var(--texto-2); }
+
+    .card p + p { margin-top: 10px; }
+
+    .card strong { color: var(--texto); font-weight: 500; }
+
+    /* =================== FORMULÁRIO =================== */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 520px;
+      margin-top: 20px;
+    }
+
+    form .btn { align-self: flex-start; margin-top: 8px; }
+
+    .aceite {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-top: 8px;
+    }
+
+    .aceite input { width: 18px; height: 18px; flex: none; margin-top: 3px; }
+
+    .nota-pequena { font-size: 14px; color: var(--texto-2); margin-top: 12px; }
+
+    /* =================== REFERÊNCIAS =================== */
+    .referencias {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--linha);
+      color: var(--texto-2);
+      font-size: 15px;
+    }
+
+    .referencias h2 { font-size: 20px; color: var(--texto); margin-bottom: 12px; }
+
+    .referencias ul { list-style: none; margin-top: 16px; }
+
+    .referencias li { margin-bottom: 14px; overflow-wrap: anywhere; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      background: var(--fundo-2);
+      border-top: 1px solid var(--linha);
+      color: var(--texto-2);
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .topo { padding: 14px 20px; }
+      main { padding: 44px 20px; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 24px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topo">
+    <a href="index.html" class="logo" aria-label="Página inicial"><span class="texto-degrade">GJ.</span></a>
+    <a href="index.html" class="voltar-site">Voltar ao site</a>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="tela-inicio">
+      <p class="rotulo">// diagnóstico gratuito</p>
+      <h1>O que a sua empresa precisa melhorar primeiro?</h1>
+      <p class="apoio">Responda 12 perguntas sobre como o trabalho acontece hoje. O resultado aparece na hora: sua nota
+        em seis dimensões, as duas prioridades e o primeiro passo de cada uma.</p>
+
+      <noscript>
+        <p class="atalho">Para responder ao diagnóstico, ative o JavaScript do navegador.</p>
+      </noscript>
+
+      <div class="campo">
+        <label for="area">Qual área você quer avaliar?</label>
+        <select id="area">
+          <option>Empresa como um todo</option>
+          <option>Produção</option>
+          <option>Logística</option>
+          <option>Administrativo</option>
+          <option>Comercial ou atendimento</option>
+          <option>Outra área</option>
+        </select>
+      </div>
+
+      <button type="button" class="btn" id="btn-comecar">Começar diagnóstico</button>
+
+      <p class="atalho">Já sabe o que quer melhorar ou automatizar?
+        <a href="index.html#contato">Fale direto comigo</a>.</p>
+    </section>
+
+    <!-- PERGUNTAS -->
+    <section id="tela-perguntas" hidden>
+      <div class="barra" aria-hidden="true"><div id="progresso"></div></div>
+      <p class="rotulo" id="contador"></p>
+      <h2 id="pergunta" tabindex="-1"></h2>
+      <div class="opcoes" id="opcoes" role="group" aria-labelledby="pergunta"></div>
+      <button type="button" class="btn btn-vazado" id="btn-voltar">Voltar</button>
+    </section>
+
+    <!-- RESULTADO -->
+    <section id="tela-resultado" hidden>
+      <p class="rotulo">// seu resultado</p>
+      <h1 id="titulo-resultado" tabindex="-1">Resultado do diagnóstico</h1>
+
+      <div class="nota-geral">
+        <span class="numero texto-degrade" id="nota"></span>
+        <span>de 100</span>
+        <span class="nivel" id="nivel"></span>
+      </div>
+      <p class="apoio" id="texto-nivel"></p>
+
+      <div class="bloco">
+        <h2>Nota por dimensão</h2>
+        <div id="dimensoes"></div>
+      </div>
+
+      <div class="bloco">
+        <h2>O que atacar primeiro</h2>
+        <div id="prioridades"></div>
+      </div>
+
+      <div class="bloco">
+        <h2>Receba a análise comentada</h2>
+        <p class="apoio">Envie seu resultado e eu comento o que ele indica para a sua empresa e por onde começar.</p>
+
+        <form id="form-lead">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" required autocomplete="name" />
+
+          <label for="empresa">Empresa</label>
+          <input type="text" id="empresa" required autocomplete="organization" />
+
+          <label for="telefone">WhatsApp</label>
+          <input type="tel" id="telefone" required autocomplete="tel" placeholder="(11) 90000-0000" />
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" required autocomplete="email" />
+
+          <div class="aceite">
+            <input type="checkbox" id="aceite" required />
+            <label for="aceite">Autorizo Guilherme Joji a usar estes dados e o resultado para entrar em contato sobre
+              este diagnóstico.</label>
+          </div>
+
+          <button type="submit" class="btn">Enviar pelo WhatsApp</button>
+          <p class="nota-pequena" id="status-envio" role="status">O WhatsApp abre com o resultado pronto. É só
+            confirmar o envio.</p>
+        </form>
+      </div>
+
+      <p class="nota-pequena">Este resultado é uma orientação inicial, baseada nas suas respostas. Ele não substitui a
+        medição na operação.</p>
+
+      <p class="atalho"><button type="button" class="btn btn-vazado" id="btn-refazer">Refazer diagnóstico</button></p>
+    </section>
+
+    <!-- REFERÊNCIAS -->
+    <section class="referencias">
+      <h2>Base e referências</h2>
+      <p>As dimensões se baseiam em pesquisas internacionais sobre práticas de gestão e lean. As perguntas, a pontuação e
+        as faixas são uma adaptação própria e resumida, e não reproduzem os questionários originais.</p>
+      <ul>
+        <li>BLOOM, N.; VAN REENEN, J. Measuring and Explaining Management Practices Across Firms and Countries.
+          <em>The Quarterly Journal of Economics</em>, v. 122, n. 4, p. 1351–1408, 2007.
+          <a href="https://doi.org/10.1162/qjec.2007.122.4.1351" target="_blank"
+            rel="noopener">doi.org/10.1162/qjec.2007.122.4.1351</a></li>
+        <li>BLOOM, N.; SADUN, R.; VAN REENEN, J. Management as a Technology? <em>NBER Working Paper</em>, n. 22327,
+          2016. <a href="https://www.nber.org/papers/w22327" target="_blank"
+            rel="noopener">nber.org/papers/w22327</a></li>
+        <li>MALMBRANDT, M.; ÅHLSTRÖM, P. An instrument for assessing lean service adoption. <em>International Journal of
+            Operations &amp; Production Management</em>, v. 33, n. 9, p. 1131–1165, 2013.
+          <a href="https://doi.org/10.1108/IJOPM-05-2011-0175" target="_blank"
+            rel="noopener">doi.org/10.1108/IJOPM-05-2011-0175</a></li>
+        <li>SHAH, R.; WARD, P. T. Defining and developing measures of lean production. <em>Journal of Operations
+            Management</em>, v. 25, n. 4, p. 785–805, 2007.
+          <a href="https://doi.org/10.1016/j.jom.2007.01.019" target="_blank"
+            rel="noopener">doi.org/10.1016/j.jom.2007.01.019</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Guilherme Joji · Consultoria em melhoria de processos e IA para empresas</p>
+  </footer>
+
+  <script>
+    /* ==========================================================
+       CONFIGURAÇÕES — altere aqui
+       ========================================================== */
+    const CONFIG = {
+      // WhatsApp que recebe os diagnósticos: 55 + DDD + número.
+      whatsapp: "5511972775432",
+
+      // Endereço da planilha do Google (configurar depois).
+      // Vazio = o contato vai só pelo WhatsApp.
+      planilhaUrl: ""
+    };
+
+    /* ==========================================================
+       PERGUNTAS — as opções vão da mais básica (0 ponto)
+       à mais madura (3 pontos). Mantenha 4 opções por pergunta.
+       ========================================================== */
+    const DIMENSOES = [
+      {
+        nome: "Indicadores",
+        motivo: "Sem medir com frequência, a empresa descobre o problema tarde e não sabe qual perda pesa mais.",
+        passo: "Escolha de 3 a 5 indicadores da área, defina um responsável para cada um e crie uma reunião curta e fixa para decidir o que fazer quando o número piorar.",
+        perguntas: [
+          {
+            texto: "Como o desempenho da área é medido?",
+            opcoes: [
+              "Não medimos, ou só olhamos quando surge um problema",
+              "Temos alguns números, levantados de vez em quando",
+              "Temos indicadores definidos e atualizados com frequência",
+              "Os indicadores seguem o ritmo da operação e todos conseguem ver"
+            ]
+          },
+          {
+            texto: "O que acontece quando um indicador piora?",
+            opcoes: [
+              "Normalmente nada, ou nem percebemos",
+              "Conversamos sobre o assunto, mas sem uma ação definida",
+              "Definimos uma ação e um responsável",
+              "Definimos ação e responsável, e verificamos se o problema foi resolvido"
+            ]
+          }
+        ]
+      },
+      {
+        nome: "Metas",
+        motivo: "Quando a meta não chega à equipe, cada um prioriza o que parece mais urgente.",
+        passo: "Desdobre a meta da empresa em uma meta simples para a área, deixe visível para a equipe e acompanhe pelo menos uma vez por mês.",
+        perguntas: [
+          {
+            texto: "A equipe sabe quais são as metas?",
+            opcoes: [
+              "Não há metas definidas",
+              "Só a liderança conhece as metas",
+              "A equipe conhece as metas da área",
+              "Cada pessoa sabe como o seu trabalho contribui para a meta"
+            ]
+          },
+          {
+            texto: "Com que frequência as metas são acompanhadas?",
+            opcoes: [
+              "Não são acompanhadas",
+              "Cerca de uma vez por ano",
+              "Todo mês ou trimestre",
+              "Toda semana ou todo dia, com ajustes quando necessário"
+            ]
+          }
+        ]
+      },
+      {
+        nome: "Processos",
+        motivo: "Sem padrão e com muita espera entre etapas, o prazo aumenta mesmo quando a equipe trabalha rápido.",
+        passo: "Mapeie um processo do início ao fim, anote quanto tempo ele fica parado em cada etapa e ataque primeiro a maior espera. Depois, defina o padrão com quem executa.",
+        perguntas: [
+          {
+            texto: "Existe um padrão para executar o trabalho?",
+            opcoes: [
+              "Cada pessoa faz do seu jeito",
+              "Existe um padrão, mas ele é pouco usado",
+              "Existe um padrão e a maioria segue",
+              "Todos seguem o padrão, e ele é melhorado com frequência"
+            ]
+          },
+          {
+            texto: "Quanto tempo o trabalho fica parado, esperando a próxima etapa?",
+            opcoes: [
+              "Não sabemos",
+              "A maior parte do tempo",
+              "Uma parte menor do tempo, e sabemos onde",
+              "Quase nada: o trabalho flui de uma etapa para a outra"
+            ]
+          }
+        ]
+      },
+      {
+        nome: "Qualidade",
+        motivo: "Corrigir só o sintoma faz o mesmo erro voltar, e o custo do retrabalho se repete.",
+        passo: "Registre os erros por duas semanas, agrupe por tipo e investigue a causa raiz do mais frequente. Mude o processo para que ele não volte.",
+        perguntas: [
+          {
+            texto: "Com que frequência é preciso refazer um trabalho?",
+            opcoes: [
+              "Todo dia, ou não sabemos dizer",
+              "Toda semana",
+              "De vez em quando",
+              "Raramente, e cada caso fica registrado"
+            ]
+          },
+          {
+            texto: "O que acontece quando um erro aparece?",
+            opcoes: [
+              "Corrigimos e seguimos em frente",
+              "Discutimos, mas ele costuma voltar",
+              "Investigamos a causa nos casos mais graves",
+              "Eliminamos a causa e mudamos o processo para não repetir"
+            ]
+          }
+        ]
+      },
+      {
+        nome: "Planejamento",
+        motivo: "Sem conhecer a demanda e o gargalo, a empresa alterna entre sobra de recurso e atraso.",
+        passo: "Compare a demanda dos últimos meses com a capacidade de cada etapa, identifique o gargalo e planeje o trabalho a partir dele.",
+        perguntas: [
+          {
+            texto: "Como a demanda é prevista?",
+            opcoes: [
+              "Não prevemos: reagimos ao que chega",
+              "Pela experiência das pessoas",
+              "Com base em dados históricos",
+              "Com dados, comparando o previsto com o realizado e corrigindo"
+            ]
+          },
+          {
+            texto: "Você conhece a capacidade e o gargalo da operação?",
+            opcoes: [
+              "Não",
+              "Temos uma noção, sem cálculo",
+              "Sim, a capacidade é calculada e o gargalo é conhecido",
+              "Sim, e o planejamento é feito a partir do gargalo"
+            ]
+          }
+        ]
+      },
+      {
+        nome: "Pessoas e tecnologia",
+        motivo: "Tarefas repetitivas ocupam o tempo que a equipe poderia usar para melhorar o próprio trabalho.",
+        passo: "Liste com a equipe as tarefas repetitivas e as horas gastas por semana. Elimine o que não é necessário, simplifique o resto e só então automatize a de maior volume.",
+        perguntas: [
+          {
+            texto: "A equipe propõe e aplica melhorias?",
+            opcoes: [
+              "Raramente",
+              "Surgem ideias, mas poucas saem do papel",
+              "Existe um canal, e parte das ideias é aplicada",
+              "Faz parte da rotina, com retorno à equipe e resultado medido"
+            ]
+          },
+          {
+            texto: "Quanto do trabalho ainda é manual e repetitivo?",
+            opcoes: [
+              "Quase tudo",
+              "Mais da metade",
+              "Uma parte menor",
+              "Quase nada: o que valia a pena já foi automatizado"
+            ]
+          }
+        ]
+      }
+    ];
+
+    // Faixas da nota geral, da maior para a menor.
+    const NIVEIS = [
+      { minimo: 85, nome: "Avançado", texto: "As práticas estão consolidadas. O ganho agora vem de refinar os pontos mais baixos e manter a rotina." },
+      { minimo: 60, nome: "Estruturado", texto: "A base existe e funciona. Atacar as duas prioridades abaixo tende a destravar o próximo avanço." },
+      { minimo: 35, nome: "Em desenvolvimento", texto: "Já há boas práticas, mas elas ainda dependem de pessoas ou não acontecem sempre." },
+      { minimo: 0, nome: "Inicial", texto: "Há bastante espaço para melhorar. Comece pequeno: uma prioridade de cada vez já faz diferença." }
+    ];
+
+    /* ================= FUNCIONAMENTO ================= */
+    const el = (id) => document.getElementById(id);
+    const criar = (tag, classe, texto) => {
+      const item = document.createElement(tag);
+      if (classe) item.className = classe;
+      if (texto !== undefined) item.textContent = texto;
+      return item;
+    };
+
+    const PERGUNTAS = DIMENSOES.flatMap((dimensao, indice) =>
+      dimensao.perguntas.map((pergunta) => ({ ...pergunta, dimensao: indice }))
+    );
+
+    let atual = 0;
+    let respostas = [];
+    let resultado = null;
+
+    const mostrarTela = (nome) => {
+      ["inicio", "perguntas", "resultado"].forEach((tela) => {
+        el(`tela-${tela}`).hidden = tela !== nome;
+      });
+      window.scrollTo(0, 0);
+    };
+
+    const mostrarPergunta = () => {
+      const pergunta = PERGUNTAS[atual];
+      el("progresso").style.width = `${(atual / PERGUNTAS.length) * 100}%`;
+      el("contador").textContent =
+        `Pergunta ${atual + 1} de ${PERGUNTAS.length} · ${DIMENSOES[pergunta.dimensao].nome}`;
+      el("pergunta").textContent = pergunta.texto;
+
+      const lista = el("opcoes");
+      lista.replaceChildren();
+      pergunta.opcoes.forEach((texto, pontos) => {
+        const botao = criar("button", "opcao", texto);
+        botao.type = "button";
+        botao.setAttribute("aria-pressed", String(respostas[atual] === pontos));
+        botao.addEventListener("click", () => responder(pontos));
+        lista.appendChild(botao);
+      });
+
+      el("pergunta").focus();
+    };
+
+    const responder = (pontos) => {
+      respostas[atual] = pontos;
+      if (atual < PERGUNTAS.length - 1) {
+        atual += 1;
+        mostrarPergunta();
+      } else {
+        mostrarResultado();
+      }
+    };
+
+    const calcular = () => {
+      const notas = DIMENSOES.map((dimensao, indice) => {
+        const pontos = PERGUNTAS.reduce(
+          (soma, pergunta, i) => (pergunta.dimensao === indice ? soma + respostas[i] : soma), 0
+        );
+        return { ...dimensao, nota: Math.round((pontos / (dimensao.perguntas.length * 3)) * 100) };
+      });
+
+      const total = respostas.reduce((soma, pontos) => soma + pontos, 0);
+      const geral = Math.round((total / (PERGUNTAS.length * 3)) * 100);
+      const nivel = NIVEIS.find((faixa) => geral >= faixa.minimo);
+
+      // As duas menores notas. No empate, vale a ordem das dimensões.
+      const prioridades = notas
+        .filter((dimensao) => dimensao.nota < 100)
+        .sort((a, b) => a.nota - b.nota)
+        .slice(0, 2);
+
+      return { notas, geral, nivel, prioridades };
+    };
+
+    const mostrarResultado = () => {
+      resultado = calcular();
+      const { notas, geral, nivel, prioridades } = resultado;
+
+      el("nota").textContent = geral;
+      el("nivel").textContent = `Nível: ${nivel.nome}`;
+      el("texto-nivel").textContent = nivel.texto;
+
+      const areaNotas = el("dimensoes");
+      areaNotas.replaceChildren();
+      notas.forEach((dimensao) => {
+        const ehPrioridade = prioridades.includes(dimensao);
+        const bloco = criar("div", ehPrioridade ? "dimensao prioridade" : "dimensao");
+        const linha = criar("div", "linha-nome");
+        linha.append(
+          criar("span", "", ehPrioridade ? `${dimensao.nome} (prioridade)` : dimensao.nome),
+          criar("span", "valor", dimensao.nota)
+        );
+        const trilho = criar("div", "trilho");
+        const preenchimento = criar("div");
+        preenchimento.style.width = `${dimensao.nota}%`;
+        trilho.appendChild(preenchimento);
+        bloco.append(linha, trilho);
+        areaNotas.appendChild(bloco);
+      });
+
+      const areaPrioridades = el("prioridades");
+      areaPrioridades.replaceChildren();
+      prioridades.forEach((dimensao, i) => {
+        const card = criar("div", "card");
+        const passo = criar("p");
+        passo.append(criar("strong", "", "Primeiro passo: "), dimensao.passo);
+        card.append(criar("h3", "", `${i + 1}. ${dimensao.nome}`), criar("p", "", dimensao.motivo), passo);
+        areaPrioridades.appendChild(card);
+      });
+      if (!prioridades.length) {
+        areaPrioridades.appendChild(
+          criar("p", "apoio", "Nenhuma dimensão ficou abaixo da nota máxima. Vale confirmar esse resultado com medições na operação.")
+        );
+      }
+
+      mostrarTela("resultado");
+      el("titulo-resultado").focus();
+    };
+
+    const iniciar = () => {
+      atual = 0;
+      respostas = [];
+      mostrarTela("perguntas");
+      mostrarPergunta();
+    };
+
+    el("btn-comecar").addEventListener("click", iniciar);
+    el("btn-refazer").addEventListener("click", () => mostrarTela("inicio"));
+    el("btn-voltar").addEventListener("click", () => {
+      if (atual === 0) {
+        mostrarTela("inicio");
+      } else {
+        atual -= 1;
+        mostrarPergunta();
+      }
+    });
+
+    // ENVIO → PLANILHA (se configurada) + WHATSAPP
+    el("form-lead").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const dados = {
+        origem: "diagnostico",
+        nome: el("nome").value.trim(),
+        empresa: el("empresa").value.trim(),
+        telefone: el("telefone").value.trim(),
+        email: el("email").value.trim(),
+        area: el("area").value,
+        nota: resultado.geral,
+        nivel: resultado.nivel.nome,
+        prioridades: resultado.prioridades.map((d) => d.nome).join(" e ") || "nenhuma",
+        dimensoes: resultado.notas.map((d) => `${d.nome}: ${d.nota}`).join(" | "),
+        aceite: "sim"
+      };
+
+      if (CONFIG.planilhaUrl) {
+        fetch(CONFIG.planilhaUrl, {
+          method: "POST",
+          mode: "no-cors",
+          keepalive: true,
+          body: new URLSearchParams(dados)
+        }).catch(() => {});
+      }
+
+      const texto = encodeURIComponent(
+        `Olá, Guilherme! Fiz o diagnóstico no site e quero a análise comentada.\n\n` +
+        `Nome: ${dados.nome}\nEmpresa: ${dados.empresa}\nWhatsApp: ${dados.telefone}\nE-mail: ${dados.email}\n\n` +
+        `Área avaliada: ${dados.area}\nNota geral: ${dados.nota} de 100 (${dados.nivel})\n` +
+        `Prioridades: ${dados.prioridades}\n${dados.dimensoes}`
+      );
+
+      window.open(`https://wa.me/${CONFIG.whatsapp}?text=${texto}`, "_blank", "noopener");
+      el("status-envio").textContent =
+        "O WhatsApp foi aberto em outra aba. Confirme o envio por lá para eu receber seu resultado.";
+    });
+  </script>
+</body>
+
+</html>
