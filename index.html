@@ -3,27 +3,36 @@
 
 <!--
   ============================================================
-  SITE GUILHERME JOJI — ARQUIVO ÚNICO
-  Para mudar WhatsApp, frases animadas ou cor das partículas:
-  procure "CONFIGURAÇÕES" (Ctrl+F) perto do fim deste arquivo.
+  SITE GUILHERME JOJI — PÁGINA INICIAL
+  A página do diagnóstico é o arquivo "diagnostico.html".
+  Para mudar WhatsApp, planilha, frases animadas ou cor das
+  partículas: procure "CONFIGURAÇÕES" (Ctrl+F) perto do fim.
   Cores e fontes: procure "VARIÁVEIS" no bloco <style>.
   Perguntas frequentes: se mudar um texto na seção DÚVIDAS,
   mude também no bloco "DADOS ESTRUTURADOS" logo abaixo.
+  Quando tiver domínio: procure "DOMÍNIO" logo abaixo.
   ============================================================
 -->
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Consultoria Lean e IA para aumentar o OEE | Guilherme Joji</title>
+  <title>Consultoria em melhoria de processos e IA para empresas | Guilherme Joji</title>
   <meta name="description"
-    content="Máquina parada, custo alto ou processo lento? Consultoria Lean Six Sigma e IA na indústria para aumentar o OEE, reduzir perdas e melhorar o EBITDA." />
+    content="Consultoria Lean Six Sigma e IA para sua empresa produzir mais, gastar menos, entregar mais rápido e errar menos. Veja resultados e faça o diagnóstico gratuito." />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:title" content="Aumente o OEE e o EBITDA da sua indústria com Lean e IA" />
+  <meta property="og:title" content="Sua empresa pode render mais com Lean e IA" />
   <meta property="og:description"
-    content="Consultoria Lean Six Sigma e IA para reduzir perdas, custos e tempo de processo na indústria." />
+    content="Melhoria de processos da produção ao administrativo: mais produtividade, menos custo, menos prazo e menos erro." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- DOMÍNIO: quando tiver o endereço, troque SEU-DOMINIO e apague as marcas de comentário das 3 linhas abaixo.
+  <link rel="canonical" href="https://SEU-DOMINIO/" />
+  <meta property="og:url" content="https://SEU-DOMINIO/" />
+  <meta property="og:image" content="https://SEU-DOMINIO/img/minhafotoprofissional2.PNG" />
+  -->
 
   <!-- DADOS ESTRUTURADOS (lidos por buscadores e IAs) -->
   <script type="application/ld+json">
@@ -34,14 +43,14 @@
         "@type": "Person",
         "@id": "#guilherme-joji",
         "name": "Guilherme Joji",
-        "jobTitle": "Consultor Lean Six Sigma e IA para indústria",
-        "description": "Engenheiro de Produção e Lean Six Sigma Black Belt. Atua com aumento de OEE, redução de perdas e IA aplicada à indústria.",
+        "jobTitle": "Consultor em melhoria de processos, Lean Six Sigma e IA",
+        "description": "Engenheiro de Produção e Lean Six Sigma Black Belt. Ajuda empresas a aumentar produtividade, reduzir custos, prazos e erros, da produção ao administrativo.",
         "worksFor": {
           "@type": "Organization",
           "name": "Produttare",
           "url": "https://produttare.com.br"
         },
-        "knowsAbout": ["OEE", "Lean Manufacturing", "Six Sigma", "Kaizen", "5S", "Inteligência Artificial na indústria", "RPA", "Redução de custos industriais"],
+        "knowsAbout": ["Melhoria de processos", "Produtividade", "Lean Manufacturing", "Lean Office", "Six Sigma", "Kaizen", "OEE", "Teoria das Restrições", "Planejamento de capacidade", "Inteligência Artificial em empresas", "RPA", "Redução de custos"],
         "sameAs": [
           "https://www.linkedin.com/in/guilherme-joji/",
           "https://github.com/GuilhermeJoji"
@@ -49,9 +58,9 @@
       },
       {
         "@type": "Service",
-        "name": "Consultoria Lean e IA para indústria",
+        "name": "Consultoria em melhoria de processos e IA para empresas",
         "serviceType": "Consultoria em melhoria operacional",
-        "description": "Diagnóstico de perdas, melhoria de processos com Lean Six Sigma e implantação de IA e RPA com retorno mensurável.",
+        "description": "Diagnóstico da operação, melhoria de processos com Lean Six Sigma e uso de automação e IA quando são o melhor meio para o resultado.",
         "provider": { "@id": "#guilherme-joji" }
       },
       {
@@ -59,7 +68,31 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Como aumentar o OEE da minha indústria?",
+            "name": "Como melhorar os processos da minha empresa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Comece medindo como o trabalho acontece hoje: tempo, custo, erros e espera. Depois escolha o processo com a maior perda, elimine a causa e acompanhe o indicador para que o ganho não se perca."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como aumentar a produtividade sem aumentar a equipe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Comece pela capacidade que você já paga e não usa. Reduzir paradas, espera, retrabalho e tarefas sem valor permite entregar mais com a mesma estrutura."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A consultoria atende só indústrias?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Os projetos incluem indústria, logística, varejo, energia, setor financeiro e serviços, tanto na operação quanto em áreas administrativas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como aumentar o OEE?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "O OEE é o resultado de disponibilidade × performance × qualidade. Para aumentar, primeiro meça os três fatores e descubra qual derruba mais o indicador. Depois, ataque a causa raiz dessa perda: paradas não planejadas, setup demorado, baixa velocidade ou refugo."
@@ -67,18 +100,10 @@
           },
           {
             "@type": "Question",
-            "name": "Como reduzir custos de produção sem comprar máquina nova?",
+            "name": "Onde a Inteligência Artificial dá retorno na empresa?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Comece pela capacidade que você já paga e não usa. Reduzir paradas, retrabalho, refugo e espera permite produzir mais com a mesma estrutura, o que baixa o custo por unidade quando há demanda para o volume adicional."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Onde a Inteligência Artificial dá retorno na indústria?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Onde existe uma perda medida, um processo estável e dados confiáveis. Exemplos comuns são previsão de falhas, inspeção de qualidade e automação de tarefas administrativas repetitivas."
+              "text": "Onde existe uma perda medida, um processo estável e dados confiáveis. Exemplos comuns são previsão de demanda, redução do consumo de materiais, inspeção de qualidade e automação de tarefas administrativas repetitivas."
             }
           },
           {
@@ -502,10 +527,6 @@
       font-weight: 500;
     }
 
-    .texto-sobre .btn-secundario {
-      margin-top: 8px;
-    }
-
     .imagem-sobre {
       flex: 1;
       max-width: 420px;
@@ -590,6 +611,34 @@
       font-family: var(--fonte-mono);
       font-size: 14px;
       color: var(--azul-claro);
+    }
+
+    /* =================== CHAMADA DO DIAGNÓSTICO =================== */
+    .faixa-diagnostico {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 40px;
+      padding: 28px;
+      border: 1px solid rgba(91, 155, 240, 0.35);
+      border-radius: 14px;
+      background: rgba(31, 111, 209, 0.10);
+    }
+
+    .faixa-diagnostico > div {
+      flex: 1 1 320px;
+    }
+
+    .faixa-diagnostico h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .faixa-diagnostico p {
+      color: var(--texto-2);
+      max-width: 620px;
     }
 
     /* =================== CASOS =================== */
@@ -897,6 +946,7 @@
       <li><a href="#problemas">Problemas</a></li>
       <li><a href="#metodo">Solução</a></li>
       <li><a href="#casos">Resultados</a></li>
+      <li><a href="diagnostico.html">Diagnóstico</a></li>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#duvidas">Dúvidas</a></li>
       <li><a class="btn-contato-nav" href="#contato">Contato</a></li>
@@ -912,6 +962,7 @@
       <li><a href="#problemas" onclick="toggleMenu()">Problemas</a></li>
       <li><a href="#metodo" onclick="toggleMenu()">Solução</a></li>
       <li><a href="#casos" onclick="toggleMenu()">Resultados</a></li>
+      <li><a href="diagnostico.html">Diagnóstico</a></li>
       <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
       <li><a href="#duvidas" onclick="toggleMenu()">Dúvidas</a></li>
       <li><a class="btn-contato-nav" href="#contato" onclick="toggleMenu()">Contato</a></li>
@@ -925,18 +976,17 @@
 
       <div class="home-container">
         <div class="topo-site slide-in-left">
-          <p class="rotulo">// consultoria Lean + IA para indústria</p>
-          <h1>Aumente o <span class="texto-degrade">OEE</span> e o <span class="texto-degrade">EBITDA</span> da sua
-            indústria com Lean e IA</h1>
+          <p class="rotulo">// consultoria em melhoria de processos</p>
+          <h1>Sua empresa pode <span class="texto-degrade">render mais</span> com Lean e IA</h1>
           <p class="slogan">
-            Máquina parada, retrabalho e processo lento consomem sua margem todos os dias. Eu encontro onde a sua
-            operação perde dinheiro, elimino a causa e aplico IA onde ela dá retorno.
+            Da produção ao administrativo, eu encontro o que trava o resultado e corrijo a causa, com Lean, automação
+            ou IA, conforme o problema pede. Sua empresa produz mais, gasta menos, entrega mais rápido e erra menos.
           </p>
-          <p class="typing-linha">Sua indústria precisa <span class="destaque" id="typing"></span></p>
+          <p class="typing-linha">Sua empresa precisa <span class="destaque" id="typing"></span></p>
 
           <div class="acoes">
-            <a href="#contato" class="btn-primario">Falar sobre minha operação</a>
-            <a href="#casos" class="btn-secundario">Ver resultado</a>
+            <a href="diagnostico.html" class="btn-primario">Fazer diagnóstico gratuito</a>
+            <a href="#casos" class="btn-secundario">Ver resultados</a>
           </div>
 
           <div class="social-icons">
@@ -950,8 +1000,8 @@
         </div>
 
         <div class="image-conteiner slide-in-right">
-          <img src="img/minhafotoprofissional2.PNG"
-            alt="Guilherme Joji, consultor Lean Six Sigma e IA para indústria" />
+          <img src="img/minhafotoprofissional2.PNG" width="260" height="360"
+            alt="Guilherme Joji, consultor em melhoria de processos, Lean Six Sigma e IA" />
         </div>
       </div>
 
@@ -964,43 +1014,43 @@
     <div class="fundo-alt">
       <section id="problemas" class="secao sessao-problemas">
         <p class="rotulo">// problemas</p>
-        <h2>Onde a sua indústria está perdendo dinheiro?</h2>
+        <h2>O que está travando o resultado da sua empresa?</h2>
         <hr class="linha-elegante" />
 
         <div class="cards-problemas">
           <div class="card card-problema">
             <i class="fa-solid fa-gauge-high" aria-hidden="true"></i>
-            <h3>OEE baixo e máquina parada</h3>
-            <p>Paradas não planejadas, setup demorado e refugo reduzem a produção, e ninguém sabe ao certo qual perda
-              pesa mais.</p>
-            <p class="solucao"><strong>Solução:</strong> medir o OEE, priorizar a maior perda e eliminar a causa
-              raiz.</p>
+            <h3>Produtividade baixa</h3>
+            <p>A equipe e as máquinas trabalham muito, mas a entrega não aumenta. Paradas, espera e gargalos consomem a
+              capacidade que você já paga.</p>
+            <p class="solucao"><strong>Solução:</strong> medir onde a capacidade se perde e eliminar a causa da maior
+              perda.</p>
           </div>
 
           <div class="card card-problema">
             <i class="fa-solid fa-coins" aria-hidden="true"></i>
-            <h3>Custo de produção alto</h3>
-            <p>A fábrica trabalha mais, mas a margem não acompanha. Retrabalho, espera e desperdício ficam escondidos
-              no custo por unidade.</p>
-            <p class="solucao"><strong>Solução:</strong> reduzir desperdícios com Lean Six Sigma e acompanhar o efeito
-              no custo.</p>
+            <h3>Custos altos</h3>
+            <p>O faturamento cresce, mas a margem não acompanha. Desperdício, descarte e retrabalho ficam escondidos no
+              custo.</p>
+            <p class="solucao"><strong>Solução:</strong> dar visibilidade ao custo real e atacar os desperdícios que
+              mais pesam.</p>
           </div>
 
           <div class="card card-problema">
             <i class="fa-solid fa-hourglass-half" aria-hidden="true"></i>
-            <h3>Processos lentos e manuais</h3>
-            <p>Planilhas, digitação repetida e aprovações demoradas ocupam a equipe e atrasam decisões.</p>
-            <p class="solucao"><strong>Solução:</strong> redesenhar o fluxo e automatizar com RPA e IA o que ainda for
-              necessário.</p>
+            <h3>Processos lentos e com erros</h3>
+            <p>Aprovações, planilhas e digitação repetida ocupam a equipe, atrasam decisões e geram retrabalho.</p>
+            <p class="solucao"><strong>Solução:</strong> redesenhar o fluxo e automatizar, com RPA ou IA, o que ainda
+              for necessário.</p>
           </div>
 
           <div class="card card-problema">
-            <i class="fa-solid fa-brain" aria-hidden="true"></i>
-            <h3>IA que não sai do piloto</h3>
-            <p>A empresa quer usar Inteligência Artificial, mas não sabe por onde começar nem como provar o
-              retorno.</p>
-            <p class="solucao"><strong>Solução:</strong> escolher a aplicação pela perda que ela resolve e medir o
-              antes e o depois.</p>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            <h3>Falta de planejamento</h3>
+            <p>Demanda, capacidade e estoque não conversam. Um dia sobra recurso, no outro falta, e a operação vive
+              apagando incêndio.</p>
+            <p class="solucao"><strong>Solução:</strong> prever a demanda, conhecer o gargalo e planejar a partir
+              dele.</p>
           </div>
         </div>
 
@@ -1013,30 +1063,38 @@
     <!-- SOLUÇÃO / MÉTODO -->
     <section id="metodo" class="secao sessao-metodo">
       <p class="rotulo">// solução</p>
-      <h2>Como aumentar o OEE e reduzir custos em 3 etapas</h2>
+      <h2>Como a melhoria acontece, em 3 etapas</h2>
       <hr class="linha-elegante" />
-      <p class="intro-secao">Primeiro a perda sai. Depois a IA entra. Assim você investe em tecnologia sabendo qual
-        resultado esperar.</p>
+      <p class="intro-secao">O ponto de partida é o resultado que a empresa precisa. A ferramenta vem depois, escolhida
+        pelo problema.</p>
 
       <div class="cards-metodo">
         <div class="card">
           <span class="numero-etapa">01</span>
-          <h3>Medir as perdas</h3>
-          <p>Levanto OEE, lead time e custo por unidade antes de qualquer mudança. Você passa a ver onde está a maior
+          <h3>Diagnosticar</h3>
+          <p>Meço a situação atual: produtividade, custo, prazo e qualidade. Você passa a ver onde está a maior
             oportunidade de ganho.</p>
         </div>
         <div class="card">
           <span class="numero-etapa">02</span>
-          <h3>Eliminar desperdícios</h3>
-          <p>Uso Lean e Six Sigma para atacar a causa raiz. Automatizar um processo com desperdício só deixa o
-            desperdício mais rápido.</p>
+          <h3>Melhorar</h3>
+          <p>Corrijo a causa com Lean, Six Sigma e gestão, junto com a equipe que vive o processo todos os dias.</p>
         </div>
         <div class="card">
           <span class="numero-etapa">03</span>
-          <h3>Aplicar IA e automação</h3>
-          <p>Implanto IA e RPA só onde o retorno é mensurável, adaptadas à sua operação e acompanhadas até o
-            resultado.</p>
+          <h3>Sustentar o ganho</h3>
+          <p>Acompanho o indicador e automatizo o que fizer sentido, com RPA ou IA, para que o resultado não se
+            perca.</p>
         </div>
+      </div>
+
+      <div class="faixa-diagnostico">
+        <div>
+          <h3>Descubra por onde começar</h3>
+          <p>Responda 12 perguntas e veja na hora a nota da sua empresa em seis dimensões, com as duas prioridades para
+            atacar primeiro.</p>
+        </div>
+        <a href="diagnostico.html" class="btn-primario">Fazer diagnóstico gratuito</a>
       </div>
     </section>
 
@@ -1046,14 +1104,14 @@
     <div class="fundo-alt">
       <section id="casos" class="secao sessao-casos">
         <p class="rotulo">// resultados</p>
-        <h2>Resultados em produção, custos, logística e administrativo</h2>
+        <h2>Melhorias comprovadas da produção ao administrativo</h2>
         <hr class="linha-elegante" />
         <p class="intro-secao">Projetos em que atuei na liderança ou na execução. Os nomes das empresas são mantidos em
           sigilo.</p>
 
         <div class="filtros-casos" id="filtros-casos" role="group" aria-label="Filtrar resultados por área">
           <button type="button" class="filtro-caso" data-filtro="destaque" aria-pressed="true">Destaques</button>
-          <button type="button" class="filtro-caso" data-filtro="producao" aria-pressed="false">Produção</button>
+          <button type="button" class="filtro-caso" data-filtro="producao" aria-pressed="false">Produtividade</button>
           <button type="button" class="filtro-caso" data-filtro="custos" aria-pressed="false">Custos</button>
           <button type="button" class="filtro-caso" data-filtro="logistica" aria-pressed="false">Logística</button>
           <button type="button" class="filtro-caso" data-filtro="administrativo"
@@ -1063,7 +1121,7 @@
         </div>
 
         <div class="cards-casos">
-          <article class="card card-caso" data-temas="destaque producao custos ia">
+          <article class="card card-caso" data-temas="destaque custos ia">
             <p class="setor">Metalurgia</p>
             <p class="numero-caso resultado texto-degrade">R$ 2,4 mi</p>
             <p class="metrica">de ganho por ano com menor consumo de zinco</p>
@@ -1090,7 +1148,7 @@
           <article class="card card-caso" data-temas="destaque custos administrativo">
             <p class="setor">Energia</p>
             <p class="numero-caso resultado texto-degrade">+R$ 270 mi</p>
-            <p class="metrica">de redução no valor pago e não coletado</p>
+            <p class="metrica">de ganho no controle do que era pago e não coletado</p>
             <h3>Controle de compras pagas e não coletadas</h3>
             <p>Melhoria dos controles sobre produtos já pagos que ainda não tinham sido retirados.</p>
           </article>
@@ -1111,7 +1169,7 @@
             <p>Projeto que integrou as duas frentes para reduzir o tempo gasto na execução dos processos.</p>
           </article>
 
-          <article class="card card-caso" data-temas="producao custos">
+          <article class="card card-caso" data-temas="custos">
             <p class="setor">Metalurgia</p>
             <p class="numero-caso resultado texto-degrade">R$ 1,25 mi</p>
             <p class="metrica">de redução de custos por ano</p>
@@ -1167,18 +1225,18 @@
             <p>Melhoria dos tempos de carregamento e descarregamento, da entrada à saída do veículo.</p>
           </article>
 
-          <article class="card card-caso" data-temas="administrativo">
+          <article class="card card-caso" data-temas="administrativo producao">
             <p class="setor">Energia</p>
             <p class="numero-caso resultado texto-degrade">29%</p>
-            <p class="metrica">de redução de FTE no back-office</p>
+            <p class="metrica">de ganho de eficiência no administrativo</p>
             <h3>Lean Office em toda a empresa</h3>
             <p>Projeto aplicado ao back-office administrativo de toda a empresa.</p>
           </article>
 
-          <article class="card card-caso" data-temas="administrativo">
+          <article class="card card-caso" data-temas="administrativo producao">
             <p class="setor">Logística</p>
             <p class="numero-caso resultado texto-degrade">43%</p>
-            <p class="metrica">de redução na equipe administrativo-financeira</p>
+            <p class="metrica">de ganho de eficiência no administrativo-financeiro</p>
             <h3>Reestruturação administrativo-financeira</h3>
             <p>Projeto piloto conduzido em operações de mais de um país.</p>
           </article>
@@ -1233,7 +1291,7 @@
         </div>
 
         <div class="cta-secao">
-          <a href="#contato" class="btn-primario">Quero resultados na minha operação</a>
+          <a href="#contato" class="btn-primario">Quero resultados na minha empresa</a>
         </div>
       </section>
     </div>
@@ -1243,19 +1301,19 @@
       <div class="conteudo">
         <div class="texto-sobre">
           <p class="rotulo">// sobre</p>
-          <h2>Consultor Lean Six Sigma, do chão de fábrica à decisão gerencial</h2>
+          <h2>Consultor em melhoria de processos, Lean Six Sigma e IA</h2>
           <hr class="linha-elegante" />
 
           <p>
             Sou <strong>Guilherme Joji</strong>, <strong>Engenheiro de Produção</strong> e <strong>Lean Six Sigma
-              Black Belt</strong>. Ajudo indústrias, empresas de logística e de serviços a produzir mais, reduzir
-            custos e usar Inteligência Artificial com retorno mensurável.
+              Black Belt</strong>. Ajudo empresas de diferentes setores a produzir mais, reduzir custos, encurtar
+            prazos e errar menos.
           </p>
 
           <p>
-            Trabalho nas duas pontas: elimino perdas no chão de fábrica e redesenho processos administrativos que
-            pesam na estrutura de custos. Para isso, integro Excelência Operacional (Lean, Six Sigma, Kaizen, 5S) e
-            Transformação Digital (RPA, IA e dados).
+            Trabalho da operação ao administrativo: elimino perdas na produção e na logística e redesenho processos de
+            escritório. Para isso, integro Excelência Operacional (Lean, Six Sigma, Kaizen, 5S) e Transformação Digital
+            (RPA, IA e dados), usando cada uma quando o problema pede.
           </p>
 
           <p>
@@ -1264,14 +1322,10 @@
             como Consultor Associado na
             <a href="https://produttare.com.br" target="_blank" rel="noopener">Produttare</a>.
           </p>
-
-          <a href="https://docs.google.com/document/d/1ryuu5a_9Y8PmaE-pu2jRdORm8a1GwxXf/view" target="_blank"
-            class="btn-secundario" rel="noopener">
-            <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Ver currículo
-          </a>
         </div>
 
-        <img class="imagem-sobre" src="img/iamac.PNG" alt="Guilherme Joji trabalhando em projeto de melhoria com IA" />
+        <img class="imagem-sobre" src="img/iamac.PNG" loading="lazy"
+          alt="Guilherme Joji trabalhando em projeto de melhoria com IA" />
       </div>
     </section>
 
@@ -1279,17 +1333,19 @@
     <div class="fundo-alt">
       <section id="competencias" class="secao sessao-competencias">
         <p class="rotulo">// ferramentas</p>
-        <h2>Ferramentas para reduzir perdas e aumentar a produtividade</h2>
+        <h2>Ferramentas escolhidas conforme o problema</h2>
         <hr class="linha-elegante" />
 
         <ul class="chips">
-          <li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> OEE</li>
           <li><i class="fa-solid fa-gears" aria-hidden="true"></i> Lean Manufacturing</li>
+          <li><i class="fa-solid fa-building" aria-hidden="true"></i> Lean Office</li>
           <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Six Sigma</li>
           <li><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Kaizen</li>
           <li><i class="fa-solid fa-table-cells" aria-hidden="true"></i> 5S</li>
-          <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligência Artificial</li>
+          <li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> OEE</li>
+          <li><i class="fa-solid fa-link" aria-hidden="true"></i> Teoria das Restrições</li>
           <li><i class="fa-solid fa-robot" aria-hidden="true"></i> RPA</li>
+          <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligência Artificial</li>
           <li><i class="fa-solid fa-database" aria-hidden="true"></i> Análise de dados</li>
         </ul>
       </section>
@@ -1298,28 +1354,40 @@
     <!-- DÚVIDAS -->
     <section id="duvidas" class="secao sessao-duvidas">
       <p class="rotulo">// dúvidas</p>
-      <h2>Perguntas frequentes sobre OEE, Lean e IA na indústria</h2>
+      <h2>Perguntas frequentes sobre melhoria de processos, Lean e IA</h2>
       <hr class="linha-elegante" />
 
       <div class="lista-duvidas">
         <details open>
-          <summary><h3>Como aumentar o OEE da minha indústria?</h3></summary>
+          <summary><h3>Como melhorar os processos da minha empresa?</h3></summary>
+          <p>Comece medindo como o trabalho acontece hoje: tempo, custo, erros e espera. Depois escolha o processo com a
+            maior perda, elimine a causa e acompanhe o indicador para que o ganho não se perca.</p>
+        </details>
+
+        <details>
+          <summary><h3>Como aumentar a produtividade sem aumentar a equipe?</h3></summary>
+          <p>Comece pela capacidade que você já paga e não usa. Reduzir paradas, espera, retrabalho e tarefas sem valor
+            permite entregar mais com a mesma estrutura.</p>
+        </details>
+
+        <details>
+          <summary><h3>A consultoria atende só indústrias?</h3></summary>
+          <p>Não. Os projetos incluem indústria, logística, varejo, energia, setor financeiro e serviços, tanto na
+            operação quanto em áreas administrativas.</p>
+        </details>
+
+        <details>
+          <summary><h3>Como aumentar o OEE?</h3></summary>
           <p>O OEE é o resultado de disponibilidade × performance × qualidade. Para aumentar, primeiro meça os três
             fatores e descubra qual derruba mais o indicador. Depois, ataque a causa raiz dessa perda: paradas não
             planejadas, setup demorado, baixa velocidade ou refugo.</p>
         </details>
 
         <details>
-          <summary><h3>Como reduzir custos de produção sem comprar máquina nova?</h3></summary>
-          <p>Comece pela capacidade que você já paga e não usa. Reduzir paradas, retrabalho, refugo e espera permite
-            produzir mais com a mesma estrutura, o que baixa o custo por unidade quando há demanda para o volume
-            adicional.</p>
-        </details>
-
-        <details>
-          <summary><h3>Onde a Inteligência Artificial dá retorno na indústria?</h3></summary>
+          <summary><h3>Onde a Inteligência Artificial dá retorno na empresa?</h3></summary>
           <p>Onde existe uma perda medida, um processo estável e dados confiáveis. Exemplos comuns são previsão de
-            falhas, inspeção de qualidade e automação de tarefas administrativas repetitivas.</p>
+            demanda, redução do consumo de materiais, inspeção de qualidade e automação de tarefas administrativas
+            repetitivas.</p>
         </details>
 
         <details>
@@ -1341,7 +1409,7 @@
     <div class="fundo-alt">
       <section id="contato" class="secao">
         <p class="rotulo">// contato</p>
-        <h2>Qual problema está custando mais caro na sua operação?</h2>
+        <h2>O que você quer melhorar na sua empresa?</h2>
         <hr class="linha-elegante" />
         <p class="intro-secao">Conte o que está acontecendo. A conversa começa pelo seu problema, não por uma
           ferramenta.</p>
@@ -1355,19 +1423,20 @@
 
           <label for="mensagem">O que você precisa resolver?</label>
           <textarea id="mensagem" name="mensagem" required
-            placeholder="Ex.: minha linha para muito e não consigo aumentar o OEE"></textarea>
+            placeholder="Ex.: a equipe trabalha muito, mas as entregas atrasam"></textarea>
 
           <button type="submit" class="btn-primario">
             <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar pelo WhatsApp
           </button>
-          <p class="ajuda-form">O WhatsApp abre com a mensagem pronta. É só confirmar o envio.</p>
+          <p class="ajuda-form">O WhatsApp abre com a mensagem pronta. É só confirmar o envio. Seus dados são usados
+            apenas para responder ao seu contato.</p>
         </form>
       </section>
     </div>
   </main>
 
   <footer>
-    <p>© 2026 Guilherme Joji · Consultoria Lean e IA para indústria</p>
+    <p>© 2026 Guilherme Joji · Consultoria em melhoria de processos e IA para empresas</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
@@ -1382,13 +1451,17 @@
       // Formato: 55 + DDD + número, só dígitos.
       whatsapp: "5511972775432",
 
-      // Frases "digitadas" no topo. Completam: "Sua indústria precisa ..."
+      // Endereço da planilha do Google (configurar depois).
+      // Vazio = o contato vai só pelo WhatsApp.
+      planilhaUrl: "",
+
+      // Frases "digitadas" no topo. Completam: "Sua empresa precisa ..."
       frasesDigitando: [
-        "aumentar o OEE",
-        "reduzir paradas de máquina",
-        "reduzir custos de produção",
-        "automatizar processos manuais",
-        "aplicar IA com retorno"
+        "aumentar a produtividade",
+        "reduzir custos",
+        "entregar mais rápido",
+        "eliminar erros e retrabalho",
+        "planejar melhor a capacidade"
       ],
 
       // Cor das partículas animadas do fundo do topo.
@@ -1471,7 +1544,7 @@
         });
       }
 
-      // FORMULÁRIO → WHATSAPP
+      // FORMULÁRIO → PLANILHA (se configurada) + WHATSAPP
       const form = document.getElementById("formContato");
       if (form) {
         form.addEventListener("submit", (event) => {
@@ -1480,6 +1553,15 @@
           const nome = document.getElementById("nome").value.trim();
           const email = document.getElementById("email").value.trim();
           const mensagem = document.getElementById("mensagem").value.trim();
+
+          if (CONFIG.planilhaUrl) {
+            fetch(CONFIG.planilhaUrl, {
+              method: "POST",
+              mode: "no-cors",
+              keepalive: true,
+              body: new URLSearchParams({ origem: "contato", nome, email, mensagem })
+            }).catch(() => {});
+          }
 
           const texto = encodeURIComponent(
             `Olá, Guilherme! Meu nome é ${nome}.\nE-mail: ${email}\nPreciso resolver: ${mensagem}`
